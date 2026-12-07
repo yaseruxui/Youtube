@@ -1,0 +1,867 @@
+{
+ "duration": 56.241633,
+ "segments": [
+  [
+   0.0,
+   2.68238
+  ],
+  [
+   3.61399,
+   5.0261
+  ],
+  [
+   5.42075,
+   6.62728
+  ],
+  [
+   6.8188,
+   9.61211
+  ],
+  [
+   10.3147,
+   12.7192
+  ],
+  [
+   13.3582,
+   16.2113
+  ],
+  [
+   16.7452,
+   17.6495
+  ],
+  [
+   18.2037,
+   20.2188
+  ],
+  [
+   20.5103,
+   21.7324
+  ],
+  [
+   22.0157,
+   23.732
+  ],
+  [
+   24.6072,
+   26.011
+  ],
+  [
+   26.5643,
+   27.3147
+  ],
+  [
+   27.8869,
+   29.9011
+  ],
+  [
+   30.2401,
+   31.7899
+  ],
+  [
+   32.3839,
+   34.189
+  ],
+  [
+   34.7312,
+   36.6118
+  ],
+  [
+   36.9981,
+   38.6464
+  ],
+  [
+   39.2529,
+   39.7641
+  ],
+  [
+   40.0161,
+   42.6535
+  ],
+  [
+   43.144,
+   43.9782
+  ],
+  [
+   44.7265,
+   47.2087
+  ],
+  [
+   47.6479,
+   49.1372
+  ],
+  [
+   49.8484,
+   51.4119
+  ],
+  [
+   51.8071,
+   52.8205
+  ],
+  [
+   53.3118,
+   54.7059
+  ],
+  [
+   55.0327,
+   55.9777
+  ]
+ ],
+ "words": [
+  {
+   "text": "They",
+   "start": 0.0,
+   "end": 0.231,
+   "phrase": 0
+  },
+  {
+   "text": "laughed",
+   "start": 0.231,
+   "end": 0.64,
+   "phrase": 0
+  },
+  {
+   "text": "at",
+   "start": 0.64,
+   "end": 0.87,
+   "phrase": 0
+  },
+  {
+   "text": "a",
+   "start": 0.87,
+   "end": 1.101,
+   "phrase": 0
+  },
+  {
+   "text": "$50",
+   "start": 1.101,
+   "end": 1.865,
+   "phrase": 0
+  },
+  {
+   "text": "million",
+   "start": 1.865,
+   "end": 2.274,
+   "phrase": 0
+  },
+  {
+   "text": "offer.",
+   "start": 2.274,
+   "end": 2.682,
+   "phrase": 0
+  },
+  {
+   "text": "It",
+   "start": 3.614,
+   "end": 3.838,
+   "phrase": 1
+  },
+  {
+   "text": "cost",
+   "start": 3.838,
+   "end": 4.062,
+   "phrase": 1
+  },
+  {
+   "text": "them",
+   "start": 4.062,
+   "end": 4.286,
+   "phrase": 1
+  },
+  {
+   "text": "everything.",
+   "start": 4.286,
+   "end": 5.026,
+   "phrase": 1
+  },
+  {
+   "text": "In",
+   "start": 5.421,
+   "end": 5.612,
+   "phrase": 2
+  },
+  {
+   "text": "the",
+   "start": 5.612,
+   "end": 5.803,
+   "phrase": 2
+  },
+  {
+   "text": "year",
+   "start": 5.803,
+   "end": 5.995,
+   "phrase": 2
+  },
+  {
+   "text": "2000,",
+   "start": 5.995,
+   "end": 6.627,
+   "phrase": 2
+  },
+  {
+   "text": "two",
+   "start": 6.819,
+   "end": 7.013,
+   "phrase": 3
+  },
+  {
+   "text": "guys",
+   "start": 7.013,
+   "end": 7.207,
+   "phrase": 3
+  },
+  {
+   "text": "walked",
+   "start": 7.207,
+   "end": 7.551,
+   "phrase": 3
+  },
+  {
+   "text": "into",
+   "start": 7.551,
+   "end": 7.894,
+   "phrase": 3
+  },
+  {
+   "text": "Blockbuster's",
+   "start": 7.894,
+   "end": 8.387,
+   "phrase": 3
+  },
+  {
+   "text": "headquarters",
+   "start": 8.387,
+   "end": 8.88,
+   "phrase": 3
+  },
+  {
+   "text": "with",
+   "start": 8.88,
+   "end": 9.074,
+   "phrase": 3
+  },
+  {
+   "text": "an",
+   "start": 9.074,
+   "end": 9.269,
+   "phrase": 3
+  },
+  {
+   "text": "offer.",
+   "start": 9.269,
+   "end": 9.612,
+   "phrase": 3
+  },
+  {
+   "text": "\"Buy",
+   "start": 10.315,
+   "end": 10.509,
+   "phrase": 4
+  },
+  {
+   "text": "our",
+   "start": 10.509,
+   "end": 10.703,
+   "phrase": 4
+  },
+  {
+   "text": "little",
+   "start": 10.703,
+   "end": 11.047,
+   "phrase": 4
+  },
+  {
+   "text": "company",
+   "start": 11.047,
+   "end": 11.539,
+   "phrase": 4
+  },
+  {
+   "text": "for",
+   "start": 11.539,
+   "end": 11.734,
+   "phrase": 4
+  },
+  {
+   "text": "$50",
+   "start": 11.734,
+   "end": 12.376,
+   "phrase": 4
+  },
+  {
+   "text": "million.\"",
+   "start": 12.376,
+   "end": 12.719,
+   "phrase": 4
+  },
+  {
+   "text": "Blockbuster's",
+   "start": 13.358,
+   "end": 13.958,
+   "phrase": 5
+  },
+  {
+   "text": "CEO",
+   "start": 13.958,
+   "end": 14.194,
+   "phrase": 5
+  },
+  {
+   "text": "almost",
+   "start": 14.194,
+   "end": 14.612,
+   "phrase": 5
+  },
+  {
+   "text": "laughed",
+   "start": 14.612,
+   "end": 15.03,
+   "phrase": 5
+  },
+  {
+   "text": "them",
+   "start": 15.03,
+   "end": 15.266,
+   "phrase": 5
+  },
+  {
+   "text": "out",
+   "start": 15.266,
+   "end": 15.503,
+   "phrase": 5
+  },
+  {
+   "text": "of",
+   "start": 15.503,
+   "end": 15.739,
+   "phrase": 5
+  },
+  {
+   "text": "the",
+   "start": 15.739,
+   "end": 15.975,
+   "phrase": 5
+  },
+  {
+   "text": "room.",
+   "start": 15.975,
+   "end": 16.211,
+   "phrase": 5
+  },
+  {
+   "text": "Why",
+   "start": 16.745,
+   "end": 16.935,
+   "phrase": 6
+  },
+  {
+   "text": "would",
+   "start": 16.935,
+   "end": 17.124,
+   "phrase": 6
+  },
+  {
+   "text": "he",
+   "start": 17.124,
+   "end": 17.314,
+   "phrase": 6
+  },
+  {
+   "text": "care?",
+   "start": 17.314,
+   "end": 17.65,
+   "phrase": 6
+  },
+  {
+   "text": "Blockbuster",
+   "start": 18.204,
+   "end": 18.837,
+   "phrase": 7
+  },
+  {
+   "text": "had",
+   "start": 18.837,
+   "end": 19.087,
+   "phrase": 7
+  },
+  {
+   "text": "thousands",
+   "start": 19.087,
+   "end": 19.528,
+   "phrase": 7
+  },
+  {
+   "text": "of",
+   "start": 19.528,
+   "end": 19.777,
+   "phrase": 7
+  },
+  {
+   "text": "stores,",
+   "start": 19.777,
+   "end": 20.219,
+   "phrase": 7
+  },
+  {
+   "text": "millions",
+   "start": 20.51,
+   "end": 20.918,
+   "phrase": 8
+  },
+  {
+   "text": "of",
+   "start": 20.918,
+   "end": 21.148,
+   "phrase": 8
+  },
+  {
+   "text": "customers,",
+   "start": 21.148,
+   "end": 21.732,
+   "phrase": 8
+  },
+  {
+   "text": "and",
+   "start": 22.016,
+   "end": 22.222,
+   "phrase": 9
+  },
+  {
+   "text": "made",
+   "start": 22.222,
+   "end": 22.588,
+   "phrase": 9
+  },
+  {
+   "text": "billions",
+   "start": 22.588,
+   "end": 22.953,
+   "phrase": 9
+  },
+  {
+   "text": "from",
+   "start": 22.953,
+   "end": 23.16,
+   "phrase": 9
+  },
+  {
+   "text": "late",
+   "start": 23.16,
+   "end": 23.525,
+   "phrase": 9
+  },
+  {
+   "text": "fees.",
+   "start": 23.525,
+   "end": 23.732,
+   "phrase": 9
+  },
+  {
+   "text": "That",
+   "start": 24.607,
+   "end": 24.781,
+   "phrase": 10
+  },
+  {
+   "text": "little",
+   "start": 24.781,
+   "end": 25.089,
+   "phrase": 10
+  },
+  {
+   "text": "company",
+   "start": 25.089,
+   "end": 25.53,
+   "phrase": 10
+  },
+  {
+   "text": "was",
+   "start": 25.53,
+   "end": 25.704,
+   "phrase": 10
+  },
+  {
+   "text": "called\u2026",
+   "start": 25.704,
+   "end": 26.011,
+   "phrase": 10
+  },
+  {
+   "text": "NETFLIX.",
+   "start": 26.564,
+   "end": 27.315,
+   "phrase": 11
+  },
+  {
+   "text": "Netflix",
+   "start": 27.887,
+   "end": 28.53,
+   "phrase": 12
+  },
+  {
+   "text": "kept",
+   "start": 28.53,
+   "end": 28.894,
+   "phrase": 12
+  },
+  {
+   "text": "mailing",
+   "start": 28.894,
+   "end": 29.537,
+   "phrase": 12
+  },
+  {
+   "text": "DVDs,",
+   "start": 29.537,
+   "end": 29.901,
+   "phrase": 12
+  },
+  {
+   "text": "then",
+   "start": 30.24,
+   "end": 30.432,
+   "phrase": 13
+  },
+  {
+   "text": "bet",
+   "start": 30.432,
+   "end": 30.624,
+   "phrase": 13
+  },
+  {
+   "text": "everything",
+   "start": 30.624,
+   "end": 31.259,
+   "phrase": 13
+  },
+  {
+   "text": "on",
+   "start": 31.259,
+   "end": 31.45,
+   "phrase": 13
+  },
+  {
+   "text": "streaming.",
+   "start": 31.45,
+   "end": 31.79,
+   "phrase": 13
+  },
+  {
+   "text": "Blockbuster",
+   "start": 32.384,
+   "end": 32.951,
+   "phrase": 14
+  },
+  {
+   "text": "kept",
+   "start": 32.951,
+   "end": 33.175,
+   "phrase": 14
+  },
+  {
+   "text": "betting",
+   "start": 33.175,
+   "end": 33.57,
+   "phrase": 14
+  },
+  {
+   "text": "on",
+   "start": 33.57,
+   "end": 33.794,
+   "phrase": 14
+  },
+  {
+   "text": "stores.",
+   "start": 33.794,
+   "end": 34.189,
+   "phrase": 14
+  },
+  {
+   "text": "Ten",
+   "start": 34.731,
+   "end": 34.964,
+   "phrase": 15
+  },
+  {
+   "text": "years",
+   "start": 34.964,
+   "end": 35.197,
+   "phrase": 15
+  },
+  {
+   "text": "later,",
+   "start": 35.197,
+   "end": 35.609,
+   "phrase": 15
+  },
+  {
+   "text": "in",
+   "start": 35.609,
+   "end": 35.842,
+   "phrase": 15
+  },
+  {
+   "text": "2010,",
+   "start": 35.842,
+   "end": 36.612,
+   "phrase": 15
+  },
+  {
+   "text": "Blockbuster",
+   "start": 36.998,
+   "end": 37.531,
+   "phrase": 16
+  },
+  {
+   "text": "filed",
+   "start": 37.531,
+   "end": 37.903,
+   "phrase": 16
+  },
+  {
+   "text": "for",
+   "start": 37.903,
+   "end": 38.113,
+   "phrase": 16
+  },
+  {
+   "text": "bankruptcy.",
+   "start": 38.113,
+   "end": 38.646,
+   "phrase": 16
+  },
+  {
+   "text": "Today,",
+   "start": 39.253,
+   "end": 39.764,
+   "phrase": 17
+  },
+  {
+   "text": "Netflix",
+   "start": 40.016,
+   "end": 40.437,
+   "phrase": 18
+  },
+  {
+   "text": "is",
+   "start": 40.437,
+   "end": 40.675,
+   "phrase": 18
+  },
+  {
+   "text": "worth",
+   "start": 40.675,
+   "end": 40.914,
+   "phrase": 18
+  },
+  {
+   "text": "hundreds",
+   "start": 40.914,
+   "end": 41.335,
+   "phrase": 18
+  },
+  {
+   "text": "of",
+   "start": 41.335,
+   "end": 41.573,
+   "phrase": 18
+  },
+  {
+   "text": "billions",
+   "start": 41.573,
+   "end": 41.994,
+   "phrase": 18
+  },
+  {
+   "text": "of",
+   "start": 41.994,
+   "end": 42.232,
+   "phrase": 18
+  },
+  {
+   "text": "dollars.",
+   "start": 42.232,
+   "end": 42.654,
+   "phrase": 18
+  },
+  {
+   "text": "And",
+   "start": 43.144,
+   "end": 43.38,
+   "phrase": 19
+  },
+  {
+   "text": "Blockbuster?",
+   "start": 43.38,
+   "end": 43.978,
+   "phrase": 19
+  },
+  {
+   "text": "There's",
+   "start": 44.727,
+   "end": 45.068,
+   "phrase": 20
+  },
+  {
+   "text": "just",
+   "start": 45.068,
+   "end": 45.262,
+   "phrase": 20
+  },
+  {
+   "text": "one",
+   "start": 45.262,
+   "end": 45.603,
+   "phrase": 20
+  },
+  {
+   "text": "store",
+   "start": 45.603,
+   "end": 45.945,
+   "phrase": 20
+  },
+  {
+   "text": "left",
+   "start": 45.945,
+   "end": 46.139,
+   "phrase": 20
+  },
+  {
+   "text": "in",
+   "start": 46.139,
+   "end": 46.332,
+   "phrase": 20
+  },
+  {
+   "text": "the",
+   "start": 46.332,
+   "end": 46.525,
+   "phrase": 20
+  },
+  {
+   "text": "entire",
+   "start": 46.525,
+   "end": 47.015,
+   "phrase": 20
+  },
+  {
+   "text": "world,",
+   "start": 47.015,
+   "end": 47.209,
+   "phrase": 20
+  },
+  {
+   "text": "in",
+   "start": 47.648,
+   "end": 47.845,
+   "phrase": 21
+  },
+  {
+   "text": "a",
+   "start": 47.845,
+   "end": 48.043,
+   "phrase": 21
+  },
+  {
+   "text": "small",
+   "start": 48.043,
+   "end": 48.241,
+   "phrase": 21
+  },
+  {
+   "text": "town",
+   "start": 48.241,
+   "end": 48.438,
+   "phrase": 21
+  },
+  {
+   "text": "in",
+   "start": 48.438,
+   "end": 48.636,
+   "phrase": 21
+  },
+  {
+   "text": "Oregon.",
+   "start": 48.636,
+   "end": 49.137,
+   "phrase": 21
+  },
+  {
+   "text": "Every",
+   "start": 49.848,
+   "end": 50.428,
+   "phrase": 22
+  },
+  {
+   "text": "empire",
+   "start": 50.428,
+   "end": 51.008,
+   "phrase": 22
+  },
+  {
+   "text": "rises.",
+   "start": 51.008,
+   "end": 51.412,
+   "phrase": 22
+  },
+  {
+   "text": "Most",
+   "start": 51.807,
+   "end": 52.06,
+   "phrase": 23
+  },
+  {
+   "text": "of",
+   "start": 52.06,
+   "end": 52.314,
+   "phrase": 23
+  },
+  {
+   "text": "them",
+   "start": 52.314,
+   "end": 52.567,
+   "phrase": 23
+  },
+  {
+   "text": "fall.",
+   "start": 52.567,
+   "end": 52.82,
+   "phrase": 23
+  },
+  {
+   "text": "And",
+   "start": 53.312,
+   "end": 53.619,
+   "phrase": 24
+  },
+  {
+   "text": "Blockbuster's",
+   "start": 53.619,
+   "end": 54.399,
+   "phrase": 24
+  },
+  {
+   "text": "fall\u2026",
+   "start": 54.399,
+   "end": 54.706,
+   "phrase": 24
+  },
+  {
+   "text": "started",
+   "start": 55.033,
+   "end": 55.476,
+   "phrase": 25
+  },
+  {
+   "text": "the",
+   "start": 55.476,
+   "end": 55.727,
+   "phrase": 25
+  },
+  {
+   "text": "day\u2026",
+   "start": 55.727,
+   "end": 55.978,
+   "phrase": 25
+  }
+ ]
+}

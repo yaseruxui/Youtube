@@ -37,12 +37,12 @@ export const YearStamp: React.FC<{ year: string; label: string; from: number; to
 };
 
 /** Rolling money counter. */
-export const MoneyCounter: React.FC<{ to: number; from: number; until: number; top?: number; label?: string }> = ({ to, from, until, top = 330, label }) => {
+export const MoneyCounter: React.FC<{ to: number; from: number; until: number; top?: number; label?: string; instant?: boolean }> = ({ to, from, until, top = 330, label, instant }) => {
   const { f, fps, t } = useT();
-  const o = fadeWin(t, from, until);
+  const o = instant ? interpolate(t, [until, until + 0.15], [1, 0], clamp) : fadeWin(t, from, until);
   if (o <= 0) return null;
-  const v = interpolate(t, [from, from + 1.4], [0, to], { ...clamp, easing: Easing.out(Easing.cubic) });
-  const done = t > from + 1.4;
+  const v = instant ? to : interpolate(t, [from, from + 1.4], [0, to], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const done = instant || t > from + 1.4;
   const pulse = done ? sp(f, fps, from + 1.4, { damping: 8, stiffness: 300 }) : 0;
   return (
     <AbsoluteFill style={{ alignItems: "center", opacity: o }}>
