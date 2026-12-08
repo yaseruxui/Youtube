@@ -1,10 +1,10 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing } from "remotion";
 import { clamp } from "../theme";
 
 export type Move = "in" | "out" | "left" | "right" | "up" | "down";
 export type Trans = "cut" | "whipL" | "whipR" | "punch" | "flash" | "glitch" | "dissolve";
-export type Scene = { src: string; start: number; end: number; move: Move; tint?: "gold" | "red" | "blue" | "none"; transIn: Trans };
+export type Scene = { src: string; start: number; end: number; move: Move; tint?: "gold" | "red" | "blue" | "none"; transIn: Trans; rate?: number; trim?: number; kb?: number };
 
 const TD: Record<Trans, number> = { cut: 0, whipL: 0.22, whipR: 0.22, punch: 0.26, flash: 0.05, glitch: 0.18, dissolve: 0.45 };
 const ease = Easing.bezier(0.7, 0, 0.3, 1);
@@ -46,7 +46,7 @@ export const SceneStack: React.FC<{ scenes: Scene[] }> = ({ scenes }) => {
         if (t < visStart || t > visEnd) return null;
 
         const p = interpolate(t, [sc.start - dIn, sc.end + dOut], [0, 1], clamp);
-        const k = kb(sc.move, p);
+        const k0 = kb(sc.move, p); const m = sc.kb ?? 1; const k = { s: 1 + (k0.s - 1) * m, x: k0.x * m, y: k0.y * m };
         let tx = k.x, ty = k.y, sc2 = k.s, blur = 0, op = 1, rot = 0, rgb = 0, z = i;
 
         // incoming
@@ -82,7 +82,13 @@ export const SceneStack: React.FC<{ scenes: Scene[] }> = ({ scenes }) => {
         }
         if (op <= 0) return null;
 
-        const img = (
+        const isVid = sc.src.endsWith(".mp4");
+        const img = isVid ? (
+          <Sequence from={Math.round(visStart * fps)} layout="none">
+            <OffthreadVideo src={staticFile(sc.src)} muted playbackRate={sc.rate ?? 1}
+              trimBefore={Math.round((sc.trim ?? 0) * fps)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          </Sequence>
+        ) : (
           <Img src={staticFile(sc.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         );
         return (

@@ -21,7 +21,7 @@ export const buildChunks = (words: Word[], maxWords = 3): Chunk[] => {
   return chunks;
 };
 
-export const Captions: React.FC<{ words: Word[]; hidePhrases: number[]; y?: number }> = ({ words, hidePhrases, y = 1270 }) => {
+export const Captions: React.FC<{ words: Word[]; hidePhrases: number[]; y?: number; red?: RegExp; gold?: RegExp }> = ({ words, hidePhrases, y = 1270, red = RED_WORDS, gold = GOLD_WORDS }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = f / fps;
@@ -36,14 +36,14 @@ export const Captions: React.FC<{ words: Word[]; hidePhrases: number[]; y?: numb
   return (
     <AbsoluteFill style={{ alignItems: "center", pointerEvents: "none" }}>
       <div style={{
-        position: "absolute", top: y, width: 960, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 22px",
+        position: "absolute", top: y, width: 960, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 34px",
         transform: `scale(${0.7 + 0.3 * pop}) translateY(${(1 - pop) * 40}px)`, opacity: out,
       }}>
         {c.words.map((w, i) => {
           const active = t >= w.start - 0.03;
           const clean = w.text.replace(/["“”]/g, "");
-          const isRed = RED_WORDS.test(clean.replace(/^\W+/, ""));
-          const isGold = GOLD_WORDS.test(clean.replace(/^["“]/, ""));
+          const isRed = red.test(clean.replace(/^\W+/, ""));
+          const isGold = gold.test(clean.replace(/^["“]/, ""));
           const wp = spring({ frame: f - Math.round(w.start * fps), fps, config: { damping: 12, stiffness: 260 } });
           const color = !active ? "rgba(255,255,255,0.55)" : isRed ? RED : isGold ? GOLD : "#FFFFFF";
           return (
