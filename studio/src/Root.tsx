@@ -19,6 +19,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Short02" component={Short02} durationInFrames={Math.round(SHORT02_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Short03" component={Short03} durationInFrames={Math.round(SHORT03_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Short03Gemini" component={Short03Gemini} durationInFrames={Math.round(GEMINI_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Short03GeminiCaptions" component={Short03Gemini} durationInFrames={Math.round(GEMINI_DURATION * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ captions: true }} />
     <Composition id="Thumb03" component={Thumb03} durationInFrames={1} fps={FPS} width={1080} height={1920} />
     <Composition id="Thumb02" component={Thumb02} durationInFrames={1} fps={FPS} width={1080} height={1920} defaultProps={{ bg: "eagle" as const }} />
   </>

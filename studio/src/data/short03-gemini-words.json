@@ -1,0 +1,335 @@
+{
+ "duration": 40.0,
+ "segments": [
+  [
+   1.43,
+   5.85
+  ],
+  [
+   6.26,
+   9.8
+  ],
+  [
+   10.1,
+   13.91
+  ],
+  [
+   14.72,
+   17.95
+  ],
+  [
+   21.34,
+   23.72
+  ],
+  [
+   24.3,
+   25.26
+  ],
+  [
+   25.64,
+   27.2
+  ],
+  [
+   31.46,
+   33.5
+  ],
+  [
+   35.0,
+   36.81
+  ],
+  [
+   37.52,
+   38.62
+  ]
+ ],
+ "words": [
+  {
+   "text": "Gold",
+   "start": 1.43,
+   "end": 1.934,
+   "phrase": 0
+  },
+  {
+   "text": "just",
+   "start": 1.934,
+   "end": 2.438,
+   "phrase": 0
+  },
+  {
+   "text": "lost",
+   "start": 2.438,
+   "end": 2.942,
+   "phrase": 0
+  },
+  {
+   "text": "a",
+   "start": 2.942,
+   "end": 3.446,
+   "phrase": 0
+  },
+  {
+   "text": "third",
+   "start": 3.446,
+   "end": 3.95,
+   "phrase": 0
+  },
+  {
+   "text": "of",
+   "start": 3.95,
+   "end": 4.454,
+   "phrase": 0
+  },
+  {
+   "text": "its",
+   "start": 4.454,
+   "end": 4.958,
+   "phrase": 0
+  },
+  {
+   "text": "value.",
+   "start": 4.958,
+   "end": 5.85,
+   "phrase": 0
+  },
+  {
+   "text": "And",
+   "start": 6.26,
+   "end": 6.586,
+   "phrase": 1
+  },
+  {
+   "text": "tomorrow,",
+   "start": 6.586,
+   "end": 7.415,
+   "phrase": 1
+  },
+  {
+   "text": "one",
+   "start": 7.415,
+   "end": 7.992,
+   "phrase": 1
+  },
+  {
+   "text": "decision",
+   "start": 7.992,
+   "end": 8.821,
+   "phrase": 1
+  },
+  {
+   "text": "could",
+   "start": 8.821,
+   "end": 9.147,
+   "phrase": 1
+  },
+  {
+   "text": "flip",
+   "start": 9.147,
+   "end": 9.474,
+   "phrase": 1
+  },
+  {
+   "text": "it.",
+   "start": 9.474,
+   "end": 9.8,
+   "phrase": 1
+  },
+  {
+   "text": "In",
+   "start": 10.1,
+   "end": 10.559,
+   "phrase": 2
+  },
+  {
+   "text": "January,",
+   "start": 10.559,
+   "end": 11.723,
+   "phrase": 2
+  },
+  {
+   "text": "gold",
+   "start": 11.723,
+   "end": 12.181,
+   "phrase": 2
+  },
+  {
+   "text": "hit",
+   "start": 12.181,
+   "end": 12.64,
+   "phrase": 2
+  },
+  {
+   "text": "a",
+   "start": 12.64,
+   "end": 13.099,
+   "phrase": 2
+  },
+  {
+   "text": "record.",
+   "start": 13.099,
+   "end": 13.91,
+   "phrase": 2
+  },
+  {
+   "text": "By",
+   "start": 14.72,
+   "end": 15.024,
+   "phrase": 3
+  },
+  {
+   "text": "November,",
+   "start": 15.024,
+   "end": 15.797,
+   "phrase": 3
+  },
+  {
+   "text": "it",
+   "start": 15.797,
+   "end": 16.101,
+   "phrase": 3
+  },
+  {
+   "text": "had",
+   "start": 16.101,
+   "end": 16.405,
+   "phrase": 3
+  },
+  {
+   "text": "crashed",
+   "start": 16.405,
+   "end": 16.944,
+   "phrase": 3
+  },
+  {
+   "text": "37%.",
+   "start": 16.944,
+   "end": 17.95,
+   "phrase": 3
+  },
+  {
+   "text": "Wednesday,",
+   "start": 21.34,
+   "end": 22.041,
+   "phrase": 4
+  },
+  {
+   "text": "2",
+   "start": 22.041,
+   "end": 22.955,
+   "phrase": 4
+  },
+  {
+   "text": "PM",
+   "start": 22.955,
+   "end": 23.231,
+   "phrase": 4
+  },
+  {
+   "text": "Eastern,",
+   "start": 23.231,
+   "end": 23.72,
+   "phrase": 4
+  },
+  {
+   "text": "the",
+   "start": 24.3,
+   "end": 24.512,
+   "phrase": 5
+  },
+  {
+   "text": "Fed",
+   "start": 24.512,
+   "end": 24.723,
+   "phrase": 5
+  },
+  {
+   "text": "decides.",
+   "start": 24.723,
+   "end": 25.26,
+   "phrase": 5
+  },
+  {
+   "text": "Three",
+   "start": 25.64,
+   "end": 26.42,
+   "phrase": 6
+  },
+  {
+   "text": "paths.",
+   "start": 26.42,
+   "end": 27.2,
+   "phrase": 6
+  },
+  {
+   "text": "One:",
+   "start": 31.46,
+   "end": 31.97,
+   "phrase": 7
+  },
+  {
+   "text": "a",
+   "start": 31.97,
+   "end": 32.258,
+   "phrase": 7
+  },
+  {
+   "text": "quarter-point",
+   "start": 32.258,
+   "end": 32.99,
+   "phrase": 7
+  },
+  {
+   "text": "hike.",
+   "start": 32.99,
+   "end": 33.5,
+   "phrase": 7
+  },
+  {
+   "text": "Markets",
+   "start": 35.0,
+   "end": 35.408,
+   "phrase": 8
+  },
+  {
+   "text": "give",
+   "start": 35.408,
+   "end": 35.816,
+   "phrase": 8
+  },
+  {
+   "text": "it",
+   "start": 35.816,
+   "end": 36.047,
+   "phrase": 8
+  },
+  {
+   "text": "95%.",
+   "start": 36.047,
+   "end": 36.81,
+   "phrase": 8
+  },
+  {
+   "text": "It's",
+   "start": 37.52,
+   "end": 37.694,
+   "phrase": 9
+  },
+  {
+   "text": "already",
+   "start": 37.694,
+   "end": 38.137,
+   "phrase": 9
+  },
+  {
+   "text": "priced",
+   "start": 38.137,
+   "end": 38.446,
+   "phrase": 9
+  },
+  {
+   "text": "in.",
+   "start": 38.446,
+   "end": 38.62,
+   "phrase": 9
+  }
+ ]
+}
