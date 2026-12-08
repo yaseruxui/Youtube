@@ -1,0 +1,903 @@
+{
+ "duration": 61.962438,
+ "segments": [
+  [
+   0.0,
+   2.17732
+  ],
+  [
+   2.70329,
+   3.43163
+  ],
+  [
+   3.76984,
+   5.1298
+  ],
+  [
+   5.93721,
+   8.47077
+  ],
+  [
+   8.93796,
+   11.999
+  ],
+  [
+   12.6559,
+   14.2712
+  ],
+  [
+   14.8337,
+   17.7125
+  ],
+  [
+   18.3535,
+   19.4857
+  ],
+  [
+   19.7585,
+   21.9084
+  ],
+  [
+   22.6053,
+   24.349
+  ],
+  [
+   24.7379,
+   26.6076
+  ],
+  [
+   27.0294,
+   27.8708
+  ],
+  [
+   28.3565,
+   28.7588
+  ],
+  [
+   29.1688,
+   30.2126
+  ],
+  [
+   30.7774,
+   32.4799
+  ],
+  [
+   32.7196,
+   34.0898
+  ],
+  [
+   34.6716,
+   37.4949
+  ],
+  [
+   38.0782,
+   39.6121
+  ],
+  [
+   39.8986,
+   42.6048
+  ],
+  [
+   43.3052,
+   45.8124
+  ],
+  [
+   46.5318,
+   46.8647
+  ],
+  [
+   47.3382,
+   48.4825
+  ],
+  [
+   49.0407,
+   52.2955
+  ],
+  [
+   52.9195,
+   53.3686
+  ],
+  [
+   53.8742,
+   54.7106
+  ],
+  [
+   55.2807,
+   57.5459
+  ],
+  [
+   57.8223,
+   59.2146
+  ],
+  [
+   59.7632,
+   60.6629
+  ],
+  [
+   60.8713,
+   61.6797
+  ]
+ ],
+ "words": [
+  {
+   "text": "Gold",
+   "start": 0.0,
+   "end": 0.248,
+   "phrase": 0
+  },
+  {
+   "text": "just",
+   "start": 0.248,
+   "end": 0.497,
+   "phrase": 0
+  },
+  {
+   "text": "lost",
+   "start": 0.497,
+   "end": 0.745,
+   "phrase": 0
+  },
+  {
+   "text": "a",
+   "start": 0.745,
+   "end": 0.993,
+   "phrase": 0
+  },
+  {
+   "text": "third",
+   "start": 0.993,
+   "end": 1.241,
+   "phrase": 0
+  },
+  {
+   "text": "of",
+   "start": 1.241,
+   "end": 1.49,
+   "phrase": 0
+  },
+  {
+   "text": "its",
+   "start": 1.49,
+   "end": 1.738,
+   "phrase": 0
+  },
+  {
+   "text": "value.",
+   "start": 1.738,
+   "end": 2.177,
+   "phrase": 0
+  },
+  {
+   "text": "And",
+   "start": 2.703,
+   "end": 2.909,
+   "phrase": 1
+  },
+  {
+   "text": "tomorrow,",
+   "start": 2.909,
+   "end": 3.432,
+   "phrase": 1
+  },
+  {
+   "text": "one",
+   "start": 3.77,
+   "end": 4.099,
+   "phrase": 2
+  },
+  {
+   "text": "decision",
+   "start": 4.099,
+   "end": 4.572,
+   "phrase": 2
+  },
+  {
+   "text": "could",
+   "start": 4.572,
+   "end": 4.758,
+   "phrase": 2
+  },
+  {
+   "text": "flip",
+   "start": 4.758,
+   "end": 4.944,
+   "phrase": 2
+  },
+  {
+   "text": "it.",
+   "start": 4.944,
+   "end": 5.13,
+   "phrase": 2
+  },
+  {
+   "text": "In",
+   "start": 5.937,
+   "end": 6.171,
+   "phrase": 3
+  },
+  {
+   "text": "January,",
+   "start": 6.171,
+   "end": 6.764,
+   "phrase": 3
+  },
+  {
+   "text": "gold",
+   "start": 6.764,
+   "end": 6.997,
+   "phrase": 3
+  },
+  {
+   "text": "hit",
+   "start": 6.997,
+   "end": 7.231,
+   "phrase": 3
+  },
+  {
+   "text": "an",
+   "start": 7.231,
+   "end": 7.465,
+   "phrase": 3
+  },
+  {
+   "text": "all-time",
+   "start": 7.465,
+   "end": 8.057,
+   "phrase": 3
+  },
+  {
+   "text": "record:",
+   "start": 8.057,
+   "end": 8.471,
+   "phrase": 3
+  },
+  {
+   "text": "$5,589",
+   "start": 8.938,
+   "end": 10.604,
+   "phrase": 4
+  },
+  {
+   "text": "an",
+   "start": 10.604,
+   "end": 11.108,
+   "phrase": 4
+  },
+  {
+   "text": "ounce.",
+   "start": 11.108,
+   "end": 11.999,
+   "phrase": 4
+  },
+  {
+   "text": "Then",
+   "start": 12.656,
+   "end": 12.85,
+   "phrase": 5
+  },
+  {
+   "text": "the",
+   "start": 12.85,
+   "end": 13.045,
+   "phrase": 5
+  },
+  {
+   "text": "Fed",
+   "start": 13.045,
+   "end": 13.239,
+   "phrase": 5
+  },
+  {
+   "text": "started",
+   "start": 13.239,
+   "end": 13.583,
+   "phrase": 5
+  },
+  {
+   "text": "raising",
+   "start": 13.583,
+   "end": 13.927,
+   "phrase": 5
+  },
+  {
+   "text": "rates.",
+   "start": 13.927,
+   "end": 14.271,
+   "phrase": 5
+  },
+  {
+   "text": "By",
+   "start": 14.834,
+   "end": 15.105,
+   "phrase": 6
+  },
+  {
+   "text": "November,",
+   "start": 15.105,
+   "end": 15.793,
+   "phrase": 6
+  },
+  {
+   "text": "gold",
+   "start": 15.793,
+   "end": 16.064,
+   "phrase": 6
+  },
+  {
+   "text": "had",
+   "start": 16.064,
+   "end": 16.336,
+   "phrase": 6
+  },
+  {
+   "text": "crashed",
+   "start": 16.336,
+   "end": 16.815,
+   "phrase": 6
+  },
+  {
+   "text": "37%.",
+   "start": 16.815,
+   "end": 17.713,
+   "phrase": 6
+  },
+  {
+   "text": "Now",
+   "start": 18.354,
+   "end": 18.591,
+   "phrase": 7
+  },
+  {
+   "text": "it's",
+   "start": 18.591,
+   "end": 18.828,
+   "phrase": 7
+  },
+  {
+   "text": "clawing",
+   "start": 18.828,
+   "end": 19.248,
+   "phrase": 7
+  },
+  {
+   "text": "back,",
+   "start": 19.248,
+   "end": 19.486,
+   "phrase": 7
+  },
+  {
+   "text": "to",
+   "start": 19.759,
+   "end": 20.112,
+   "phrase": 8
+  },
+  {
+   "text": "around",
+   "start": 20.112,
+   "end": 20.738,
+   "phrase": 8
+  },
+  {
+   "text": "$3,780.",
+   "start": 20.738,
+   "end": 21.908,
+   "phrase": 8
+  },
+  {
+   "text": "Wednesday,",
+   "start": 22.605,
+   "end": 23.119,
+   "phrase": 9
+  },
+  {
+   "text": "2",
+   "start": 23.119,
+   "end": 23.789,
+   "phrase": 9
+  },
+  {
+   "text": "PM",
+   "start": 23.789,
+   "end": 23.991,
+   "phrase": 9
+  },
+  {
+   "text": "Eastern,",
+   "start": 23.991,
+   "end": 24.349,
+   "phrase": 9
+  },
+  {
+   "text": "Fed",
+   "start": 24.738,
+   "end": 24.994,
+   "phrase": 10
+  },
+  {
+   "text": "chair",
+   "start": 24.994,
+   "end": 25.25,
+   "phrase": 10
+  },
+  {
+   "text": "Kevin",
+   "start": 25.25,
+   "end": 25.702,
+   "phrase": 10
+  },
+  {
+   "text": "Warsh",
+   "start": 25.702,
+   "end": 25.958,
+   "phrase": 10
+  },
+  {
+   "text": "decides.",
+   "start": 25.958,
+   "end": 26.608,
+   "phrase": 10
+  },
+  {
+   "text": "Three",
+   "start": 27.029,
+   "end": 27.45,
+   "phrase": 11
+  },
+  {
+   "text": "paths.",
+   "start": 27.45,
+   "end": 27.871,
+   "phrase": 11
+  },
+  {
+   "text": "One:",
+   "start": 28.357,
+   "end": 28.759,
+   "phrase": 12
+  },
+  {
+   "text": "a",
+   "start": 29.169,
+   "end": 29.365,
+   "phrase": 13
+  },
+  {
+   "text": "quarter-point",
+   "start": 29.365,
+   "end": 29.865,
+   "phrase": 13
+  },
+  {
+   "text": "hike.",
+   "start": 29.865,
+   "end": 30.213,
+   "phrase": 13
+  },
+  {
+   "text": "Markets",
+   "start": 30.777,
+   "end": 31.161,
+   "phrase": 14
+  },
+  {
+   "text": "give",
+   "start": 31.161,
+   "end": 31.545,
+   "phrase": 14
+  },
+  {
+   "text": "it",
+   "start": 31.545,
+   "end": 31.762,
+   "phrase": 14
+  },
+  {
+   "text": "95%,",
+   "start": 31.762,
+   "end": 32.48,
+   "phrase": 14
+  },
+  {
+   "text": "so",
+   "start": 32.72,
+   "end": 32.907,
+   "phrase": 15
+  },
+  {
+   "text": "it's",
+   "start": 32.907,
+   "end": 33.095,
+   "phrase": 15
+  },
+  {
+   "text": "already",
+   "start": 33.095,
+   "end": 33.571,
+   "phrase": 15
+  },
+  {
+   "text": "priced",
+   "start": 33.571,
+   "end": 33.902,
+   "phrase": 15
+  },
+  {
+   "text": "in.",
+   "start": 33.902,
+   "end": 34.09,
+   "phrase": 15
+  },
+  {
+   "text": "And",
+   "start": 34.672,
+   "end": 34.879,
+   "phrase": 16
+  },
+  {
+   "text": "history",
+   "start": 34.879,
+   "end": 35.405,
+   "phrase": 16
+  },
+  {
+   "text": "says",
+   "start": 35.405,
+   "end": 35.613,
+   "phrase": 16
+  },
+  {
+   "text": "priced-in",
+   "start": 35.613,
+   "end": 36.139,
+   "phrase": 16
+  },
+  {
+   "text": "hikes",
+   "start": 36.139,
+   "end": 36.506,
+   "phrase": 16
+  },
+  {
+   "text": "can",
+   "start": 36.506,
+   "end": 36.713,
+   "phrase": 16
+  },
+  {
+   "text": "mark",
+   "start": 36.713,
+   "end": 36.921,
+   "phrase": 16
+  },
+  {
+   "text": "the",
+   "start": 36.921,
+   "end": 37.128,
+   "phrase": 16
+  },
+  {
+   "text": "bottom.",
+   "start": 37.128,
+   "end": 37.495,
+   "phrase": 16
+  },
+  {
+   "text": "In",
+   "start": 38.078,
+   "end": 38.302,
+   "phrase": 17
+  },
+  {
+   "text": "December",
+   "start": 38.302,
+   "end": 38.871,
+   "phrase": 17
+  },
+  {
+   "text": "2015,",
+   "start": 38.871,
+   "end": 39.612,
+   "phrase": 17
+  },
+  {
+   "text": "gold",
+   "start": 39.899,
+   "end": 40.118,
+   "phrase": 18
+  },
+  {
+   "text": "hit",
+   "start": 40.118,
+   "end": 40.338,
+   "phrase": 18
+  },
+  {
+   "text": "a",
+   "start": 40.338,
+   "end": 40.558,
+   "phrase": 18
+  },
+  {
+   "text": "six-year",
+   "start": 40.558,
+   "end": 40.947,
+   "phrase": 18
+  },
+  {
+   "text": "low",
+   "start": 40.947,
+   "end": 41.167,
+   "phrase": 18
+  },
+  {
+   "text": "right",
+   "start": 41.167,
+   "end": 41.387,
+   "phrase": 18
+  },
+  {
+   "text": "after",
+   "start": 41.387,
+   "end": 41.776,
+   "phrase": 18
+  },
+  {
+   "text": "the",
+   "start": 41.776,
+   "end": 41.996,
+   "phrase": 18
+  },
+  {
+   "text": "Fed's",
+   "start": 41.996,
+   "end": 42.216,
+   "phrase": 18
+  },
+  {
+   "text": "hike\u2026",
+   "start": 42.216,
+   "end": 42.605,
+   "phrase": 18
+  },
+  {
+   "text": "then",
+   "start": 43.305,
+   "end": 43.581,
+   "phrase": 19
+  },
+  {
+   "text": "jumped",
+   "start": 43.581,
+   "end": 44.07,
+   "phrase": 19
+  },
+  {
+   "text": "27%",
+   "start": 44.07,
+   "end": 44.984,
+   "phrase": 19
+  },
+  {
+   "text": "in",
+   "start": 44.984,
+   "end": 45.26,
+   "phrase": 19
+  },
+  {
+   "text": "six",
+   "start": 45.26,
+   "end": 45.536,
+   "phrase": 19
+  },
+  {
+   "text": "months.",
+   "start": 45.536,
+   "end": 45.812,
+   "phrase": 19
+  },
+  {
+   "text": "Two:",
+   "start": 46.532,
+   "end": 46.865,
+   "phrase": 20
+  },
+  {
+   "text": "a",
+   "start": 47.338,
+   "end": 47.642,
+   "phrase": 21
+  },
+  {
+   "text": "half-point",
+   "start": 47.642,
+   "end": 48.179,
+   "phrase": 21
+  },
+  {
+   "text": "shock.",
+   "start": 48.179,
+   "end": 48.483,
+   "phrase": 21
+  },
+  {
+   "text": "The",
+   "start": 49.041,
+   "end": 49.276,
+   "phrase": 22
+  },
+  {
+   "text": "dollar",
+   "start": 49.276,
+   "end": 49.692,
+   "phrase": 22
+  },
+  {
+   "text": "surges,",
+   "start": 49.692,
+   "end": 50.108,
+   "phrase": 22
+  },
+  {
+   "text": "and",
+   "start": 50.108,
+   "end": 50.343,
+   "phrase": 22
+  },
+  {
+   "text": "gold",
+   "start": 50.343,
+   "end": 50.578,
+   "phrase": 22
+  },
+  {
+   "text": "could",
+   "start": 50.578,
+   "end": 50.813,
+   "phrase": 22
+  },
+  {
+   "text": "retest",
+   "start": 50.813,
+   "end": 51.229,
+   "phrase": 22
+  },
+  {
+   "text": "its",
+   "start": 51.229,
+   "end": 51.464,
+   "phrase": 22
+  },
+  {
+   "text": "November",
+   "start": 51.464,
+   "end": 52.06,
+   "phrase": 22
+  },
+  {
+   "text": "low.",
+   "start": 52.06,
+   "end": 52.295,
+   "phrase": 22
+  },
+  {
+   "text": "Three:",
+   "start": 52.919,
+   "end": 53.369,
+   "phrase": 23
+  },
+  {
+   "text": "no",
+   "start": 53.874,
+   "end": 54.05,
+   "phrase": 24
+  },
+  {
+   "text": "hike",
+   "start": 54.05,
+   "end": 54.36,
+   "phrase": 24
+  },
+  {
+   "text": "at",
+   "start": 54.36,
+   "end": 54.535,
+   "phrase": 24
+  },
+  {
+   "text": "all.",
+   "start": 54.535,
+   "end": 54.711,
+   "phrase": 24
+  },
+  {
+   "text": "The",
+   "start": 55.281,
+   "end": 55.476,
+   "phrase": 25
+  },
+  {
+   "text": "surprise",
+   "start": 55.476,
+   "end": 55.971,
+   "phrase": 25
+  },
+  {
+   "text": "almost",
+   "start": 55.971,
+   "end": 56.316,
+   "phrase": 25
+  },
+  {
+   "text": "nobody",
+   "start": 56.316,
+   "end": 56.811,
+   "phrase": 25
+  },
+  {
+   "text": "is",
+   "start": 56.811,
+   "end": 57.006,
+   "phrase": 25
+  },
+  {
+   "text": "betting",
+   "start": 57.006,
+   "end": 57.351,
+   "phrase": 25
+  },
+  {
+   "text": "on,",
+   "start": 57.351,
+   "end": 57.546,
+   "phrase": 25
+  },
+  {
+   "text": "and",
+   "start": 57.822,
+   "end": 58.074,
+   "phrase": 26
+  },
+  {
+   "text": "gold's",
+   "start": 58.074,
+   "end": 58.325,
+   "phrase": 26
+  },
+  {
+   "text": "dream",
+   "start": 58.325,
+   "end": 58.576,
+   "phrase": 26
+  },
+  {
+   "text": "scenario.",
+   "start": 58.576,
+   "end": 59.215,
+   "phrase": 26
+  },
+  {
+   "text": "Whatever",
+   "start": 59.763,
+   "end": 60.293,
+   "phrase": 27
+  },
+  {
+   "text": "happens,",
+   "start": 60.293,
+   "end": 60.663,
+   "phrase": 27
+  },
+  {
+   "text": "remember",
+   "start": 60.871,
+   "end": 61.451,
+   "phrase": 28
+  },
+  {
+   "text": "this\u2026",
+   "start": 61.451,
+   "end": 61.68,
+   "phrase": 28
+  }
+ ]
+}
