@@ -1,867 +1,875 @@
 {
- "duration": 54.151837,
+ "duration": 55.04,
  "segments": [
   [
-   0,
-   1.709
+   0.0,
+   1.54678
   ],
   [
-   2.1,
-   2.952
+   2.34143,
+   3.2254
   ],
   [
-   3.343,
-   4.957
+   3.75143,
+   5.06515
   ],
   [
-   5.348,
-   8.539
+   5.95626,
+   9.64048
   ],
   [
-   8.93,
-   10.013
+   10.2344,
+   11.1138
   ],
   [
-   10.404,
-   12.261
+   11.8165,
+   13.3511
   ],
   [
-   12.652,
-   13.844
+   13.7578,
+   14.7514
   ],
   [
-   14.235,
-   14.987
+   15.1696,
+   15.672
   ],
   [
-   15.378,
-   18.422
+   15.9903,
+   15.991
   ],
   [
-   18.813,
-   21.348
+   16.1881,
+   19.2135
   ],
   [
-   21.739,
-   22.739
+   19.9995,
+   22.3831
   ],
   [
-   23.13,
-   24.352
+   22.8212,
+   23.8713
   ],
   [
-   24.744,
-   26.37
+   24.2468,
+   24.942
   ],
   [
-   26.761,
-   28.044
+   25.7913,
+   27.2217
   ],
   [
-   28.435,
-   32.313
+   27.572,
+   28.4837
   ],
   [
-   32.704,
-   34.144
+   29.4837,
+   33.1897
   ],
   [
-   34.535,
-   38.909
+   33.8492,
+   34.9121
   ],
   [
-   39.3,
-   40.544
+   35.8703,
+   40.6957
   ],
   [
-   40.935,
-   43.678
+   41.7887,
+   42.6945
   ],
   [
-   44.07,
-   47.491
+   43.2856,
+   45.7409
   ],
   [
-   47.883,
-   49.691
+   46.3136,
+   47.8886
   ],
   [
-   50.083,
-   51.07
+   48.3367,
+   49.218
   ],
   [
-   51.461,
-   53.731
+   49.7031,
+   50.8003
+  ],
+  [
+   51.5917,
+   52.2697
+  ],
+  [
+   52.7961,
+   54.6577
   ]
  ],
  "words": [
   {
    "text": "He",
-   "start": 0,
-   "end": 0.214,
+   "start": 0.0,
+   "end": 0.212,
    "phrase": 0
   },
   {
    "text": "was",
-   "start": 0.214,
-   "end": 0.427,
+   "start": 0.212,
+   "end": 0.423,
    "phrase": 0
   },
   {
    "text": "hand-picked",
-   "start": 0.427,
-   "end": 1.068,
+   "start": 0.423,
+   "end": 0.961,
    "phrase": 0
   },
   {
    "text": "to",
-   "start": 1.068,
-   "end": 1.282,
+   "start": 0.961,
+   "end": 1.172,
    "phrase": 0
   },
   {
    "text": "obey.",
-   "start": 1.282,
-   "end": 1.709,
+   "start": 1.172,
+   "end": 1.547,
    "phrase": 0
   },
   {
    "text": "On",
-   "start": 2.1,
-   "end": 2.313,
+   "start": 2.341,
+   "end": 2.591,
    "phrase": 1
   },
   {
    "text": "Wednesday\u2026",
-   "start": 2.313,
-   "end": 2.952,
+   "start": 2.591,
+   "end": 3.225,
    "phrase": 1
   },
   {
    "text": "he's",
-   "start": 3.343,
-   "end": 3.574,
+   "start": 3.751,
+   "end": 3.96,
    "phrase": 2
   },
   {
    "text": "expected",
-   "start": 3.574,
-   "end": 4.265,
+   "start": 3.96,
+   "end": 4.488,
    "phrase": 2
   },
   {
    "text": "to",
-   "start": 4.265,
-   "end": 4.496,
+   "start": 4.488,
+   "end": 4.697,
    "phrase": 2
   },
   {
    "text": "defy.",
-   "start": 4.496,
-   "end": 4.957,
+   "start": 4.697,
+   "end": 5.065,
    "phrase": 2
   },
   {
    "text": "In",
-   "start": 5.348,
-   "end": 5.525,
+   "start": 5.956,
+   "end": 7.798,
    "phrase": 3
   },
   {
    "text": "May,",
-   "start": 5.525,
-   "end": 5.702,
+   "start": 7.798,
+   "end": 9.64,
    "phrase": 3
   },
   {
    "text": "Kevin",
-   "start": 5.702,
-   "end": 6.057,
-   "phrase": 3
+   "start": 10.234,
+   "end": 10.339,
+   "phrase": 4
   },
   {
    "text": "Warsh",
-   "start": 6.057,
-   "end": 6.234,
-   "phrase": 3
+   "start": 10.339,
+   "end": 10.398,
+   "phrase": 4
   },
   {
    "text": "was",
-   "start": 6.234,
-   "end": 6.412,
-   "phrase": 3
+   "start": 10.398,
+   "end": 10.458,
+   "phrase": 4
   },
   {
    "text": "sworn",
-   "start": 6.412,
-   "end": 6.589,
-   "phrase": 3
+   "start": 10.458,
+   "end": 10.517,
+   "phrase": 4
   },
   {
    "text": "in",
-   "start": 6.589,
-   "end": 6.766,
-   "phrase": 3
+   "start": 10.517,
+   "end": 10.576,
+   "phrase": 4
   },
   {
    "text": "as",
-   "start": 6.766,
-   "end": 6.943,
-   "phrase": 3
+   "start": 10.576,
+   "end": 10.635,
+   "phrase": 4
   },
   {
    "text": "chair",
-   "start": 6.943,
-   "end": 7.121,
-   "phrase": 3
+   "start": 10.635,
+   "end": 10.695,
+   "phrase": 4
   },
   {
    "text": "of",
-   "start": 7.121,
-   "end": 7.298,
-   "phrase": 3
+   "start": 10.695,
+   "end": 10.754,
+   "phrase": 4
   },
   {
    "text": "the",
-   "start": 7.298,
-   "end": 7.475,
-   "phrase": 3
+   "start": 10.754,
+   "end": 10.813,
+   "phrase": 4
   },
   {
    "text": "Federal",
-   "start": 7.475,
-   "end": 8.007,
-   "phrase": 3
+   "start": 10.813,
+   "end": 10.963,
+   "phrase": 4
   },
   {
    "text": "Reserve.",
-   "start": 8.007,
-   "end": 8.539,
-   "phrase": 3
+   "start": 10.963,
+   "end": 11.114,
+   "phrase": 4
   },
   {
    "text": "At",
-   "start": 8.93,
-   "end": 9.111,
-   "phrase": 4
+   "start": 11.816,
+   "end": 12.094,
+   "phrase": 5
   },
   {
    "text": "the",
-   "start": 9.111,
-   "end": 9.291,
-   "phrase": 4
+   "start": 12.094,
+   "end": 12.371,
+   "phrase": 5
   },
   {
    "text": "White",
-   "start": 9.291,
-   "end": 9.652,
-   "phrase": 4
+   "start": 12.371,
+   "end": 12.861,
+   "phrase": 5
   },
   {
    "text": "House.",
-   "start": 9.652,
-   "end": 10.013,
-   "phrase": 4
+   "start": 12.861,
+   "end": 13.351,
+   "phrase": 5
   },
   {
    "text": "The",
-   "start": 10.404,
-   "end": 10.611,
-   "phrase": 5
+   "start": 13.758,
+   "end": 13.881,
+   "phrase": 6
   },
   {
    "text": "President",
-   "start": 10.611,
-   "end": 11.23,
-   "phrase": 5
+   "start": 13.881,
+   "end": 14.193,
+   "phrase": 6
   },
   {
    "text": "wanted",
-   "start": 11.23,
-   "end": 11.642,
-   "phrase": 5
+   "start": 14.193,
+   "end": 14.411,
+   "phrase": 6
   },
   {
    "text": "cheap",
-   "start": 11.642,
-   "end": 11.848,
-   "phrase": 5
+   "start": 14.411,
+   "end": 14.534,
+   "phrase": 6
   },
   {
    "text": "money.",
-   "start": 11.848,
-   "end": 12.261,
-   "phrase": 5
+   "start": 14.534,
+   "end": 14.751,
+   "phrase": 6
   },
   {
    "text": "Lower",
-   "start": 12.652,
-   "end": 13.129,
-   "phrase": 6
+   "start": 15.17,
+   "end": 15.376,
+   "phrase": 7
   },
   {
    "text": "mortgages.",
-   "start": 13.129,
-   "end": 13.844,
-   "phrase": 6
+   "start": 15.376,
+   "end": 15.672,
+   "phrase": 7
   },
   {
    "text": "A",
-   "start": 14.235,
-   "end": 14.611,
-   "phrase": 7
+   "start": 15.99,
+   "end": 15.991,
+   "phrase": 8
   },
   {
    "text": "boom.",
-   "start": 14.611,
-   "end": 14.987,
-   "phrase": 7
+   "start": 15.991,
+   "end": 15.991,
+   "phrase": 8
   },
   {
    "text": "Instead,",
-   "start": 15.378,
-   "end": 16.055,
-   "phrase": 8
+   "start": 16.188,
+   "end": 16.704,
+   "phrase": 9
   },
   {
    "text": "inflation",
-   "start": 16.055,
-   "end": 17.069,
-   "phrase": 8
+   "start": 16.704,
+   "end": 17.443,
+   "phrase": 9
   },
   {
    "text": "climbed",
-   "start": 17.069,
-   "end": 17.745,
-   "phrase": 8
+   "start": 17.443,
+   "end": 17.959,
+   "phrase": 9
   },
   {
    "text": "to",
-   "start": 17.745,
-   "end": 18.084,
-   "phrase": 8
+   "start": 17.959,
+   "end": 18.25,
+   "phrase": 9
   },
   {
    "text": "3.8%.",
-   "start": 18.084,
-   "end": 18.422,
-   "phrase": 8
+   "start": 18.25,
+   "end": 19.213,
+   "phrase": 9
   },
   {
    "text": "So",
-   "start": 18.813,
-   "end": 19.024,
-   "phrase": 9
+   "start": 20.0,
+   "end": 20.219,
+   "phrase": 10
   },
   {
    "text": "in",
-   "start": 19.024,
-   "end": 19.236,
-   "phrase": 9
+   "start": 20.219,
+   "end": 20.439,
+   "phrase": 10
   },
   {
    "text": "September,",
-   "start": 19.236,
-   "end": 19.869,
-   "phrase": 9
+   "start": 20.439,
+   "end": 20.997,
+   "phrase": 10
   },
   {
    "text": "Warsh",
-   "start": 19.869,
-   "end": 20.08,
-   "phrase": 9
+   "start": 20.997,
+   "end": 21.217,
+   "phrase": 10
   },
   {
    "text": "did",
-   "start": 20.08,
-   "end": 20.292,
-   "phrase": 9
+   "start": 21.217,
+   "end": 21.436,
+   "phrase": 10
   },
   {
    "text": "the",
-   "start": 20.292,
-   "end": 20.503,
-   "phrase": 9
+   "start": 21.436,
+   "end": 21.656,
+   "phrase": 10
   },
   {
    "text": "unthinkable.",
-   "start": 20.503,
-   "end": 21.348,
-   "phrase": 9
+   "start": 21.656,
+   "end": 22.383,
+   "phrase": 10
   },
   {
    "text": "He",
-   "start": 21.739,
-   "end": 21.939,
-   "phrase": 10
+   "start": 22.821,
+   "end": 23.053,
+   "phrase": 11
   },
   {
    "text": "raised",
-   "start": 21.939,
-   "end": 22.339,
-   "phrase": 10
+   "start": 23.053,
+   "end": 23.462,
+   "phrase": 11
   },
   {
    "text": "rates.",
-   "start": 22.339,
-   "end": 22.739,
-   "phrase": 10
+   "start": 23.462,
+   "end": 23.871,
+   "phrase": 11
   },
   {
    "text": "Trump's",
-   "start": 23.13,
-   "end": 23.538,
-   "phrase": 11
+   "start": 24.247,
+   "end": 24.498,
+   "phrase": 12
   },
   {
    "text": "answer?",
-   "start": 23.538,
-   "end": 24.352,
-   "phrase": 11
+   "start": 24.498,
+   "end": 24.942,
+   "phrase": 12
   },
   {
    "text": "\"We",
-   "start": 24.744,
-   "end": 24.924,
-   "phrase": 12
+   "start": 25.791,
+   "end": 25.959,
+   "phrase": 13
   },
   {
    "text": "don't",
-   "start": 24.924,
-   "end": 25.105,
-   "phrase": 12
+   "start": 25.959,
+   "end": 26.126,
+   "phrase": 13
   },
   {
    "text": "need",
-   "start": 25.105,
-   "end": 25.286,
-   "phrase": 12
+   "start": 26.126,
+   "end": 26.294,
+   "phrase": 13
   },
   {
    "text": "a",
-   "start": 25.286,
-   "end": 25.466,
-   "phrase": 12
+   "start": 26.294,
+   "end": 26.461,
+   "phrase": 13
   },
   {
    "text": "little",
-   "start": 25.466,
-   "end": 25.828,
-   "phrase": 12
+   "start": 26.461,
+   "end": 26.758,
+   "phrase": 13
   },
   {
    "text": "rate",
-   "start": 25.828,
-   "end": 26.189,
-   "phrase": 12
+   "start": 26.758,
+   "end": 27.054,
+   "phrase": 13
   },
   {
    "text": "cut.",
-   "start": 26.189,
-   "end": 26.37,
-   "phrase": 12
+   "start": 27.054,
+   "end": 27.222,
+   "phrase": 13
   },
   {
    "text": "We",
-   "start": 26.761,
-   "end": 26.975,
-   "phrase": 13
+   "start": 27.572,
+   "end": 27.73,
+   "phrase": 14
   },
   {
    "text": "need",
-   "start": 26.975,
-   "end": 27.188,
-   "phrase": 13
+   "start": 27.73,
+   "end": 27.888,
+   "phrase": 14
   },
   {
    "text": "a",
-   "start": 27.188,
-   "end": 27.402,
-   "phrase": 13
+   "start": 27.888,
+   "end": 28.046,
+   "phrase": 14
   },
   {
    "text": "giant",
-   "start": 27.402,
-   "end": 27.616,
-   "phrase": 13
+   "start": 28.046,
+   "end": 28.204,
+   "phrase": 14
   },
   {
    "text": "one.\"",
-   "start": 27.616,
-   "end": 28.044,
-   "phrase": 13
+   "start": 28.204,
+   "end": 28.484,
+   "phrase": 14
   },
   {
    "text": "But",
-   "start": 28.435,
-   "end": 28.663,
-   "phrase": 14
+   "start": 29.484,
+   "end": 29.688,
+   "phrase": 15
   },
   {
    "text": "markets",
-   "start": 28.663,
-   "end": 29.119,
-   "phrase": 14
+   "start": 29.688,
+   "end": 30.049,
+   "phrase": 15
   },
   {
    "text": "now",
-   "start": 29.119,
-   "end": 29.347,
-   "phrase": 14
+   "start": 30.049,
+   "end": 30.253,
+   "phrase": 15
   },
   {
    "text": "put",
-   "start": 29.347,
-   "end": 29.576,
-   "phrase": 14
+   "start": 30.253,
+   "end": 30.457,
+   "phrase": 15
   },
   {
    "text": "the",
-   "start": 29.576,
-   "end": 29.804,
-   "phrase": 14
+   "start": 30.457,
+   "end": 30.661,
+   "phrase": 15
   },
   {
    "text": "odds",
-   "start": 29.804,
-   "end": 30.032,
-   "phrase": 14
+   "start": 30.661,
+   "end": 30.866,
+   "phrase": 15
   },
   {
    "text": "of",
-   "start": 30.032,
-   "end": 30.26,
-   "phrase": 14
+   "start": 30.866,
+   "end": 31.07,
+   "phrase": 15
   },
   {
    "text": "another",
-   "start": 30.26,
-   "end": 30.944,
-   "phrase": 14
+   "start": 31.07,
+   "end": 31.588,
+   "phrase": 15
   },
   {
    "text": "hike",
-   "start": 30.944,
-   "end": 31.401,
-   "phrase": 14
+   "start": 31.588,
+   "end": 31.949,
+   "phrase": 15
   },
   {
    "text": "at",
-   "start": 31.401,
-   "end": 31.629,
-   "phrase": 14
+   "start": 31.949,
+   "end": 32.153,
+   "phrase": 15
   },
   {
    "text": "about",
-   "start": 31.629,
-   "end": 32.085,
-   "phrase": 14
+   "start": 32.153,
+   "end": 32.514,
+   "phrase": 15
   },
   {
    "text": "96%.",
-   "start": 32.085,
-   "end": 32.313,
-   "phrase": 14
+   "start": 32.514,
+   "end": 33.19,
+   "phrase": 15
   },
   {
    "text": "This",
-   "start": 32.704,
-   "end": 32.884,
-   "phrase": 15
+   "start": 33.849,
+   "end": 33.999,
+   "phrase": 16
   },
   {
    "text": "has",
-   "start": 32.884,
-   "end": 33.064,
-   "phrase": 15
+   "start": 33.999,
+   "end": 34.15,
+   "phrase": 16
   },
   {
    "text": "happened",
-   "start": 33.064,
-   "end": 33.604,
-   "phrase": 15
+   "start": 34.15,
+   "end": 34.531,
+   "phrase": 16
   },
   {
    "text": "before.",
-   "start": 33.604,
-   "end": 34.144,
-   "phrase": 15
+   "start": 34.531,
+   "end": 34.912,
+   "phrase": 16
   },
   {
    "text": "In",
-   "start": 34.535,
-   "end": 34.792,
-   "phrase": 16
+   "start": 35.87,
+   "end": 36.133,
+   "phrase": 17
   },
   {
    "text": "1971,",
-   "start": 34.792,
-   "end": 35.049,
-   "phrase": 16
+   "start": 36.133,
+   "end": 37.001,
+   "phrase": 17
   },
   {
    "text": "Nixon",
-   "start": 35.049,
-   "end": 35.564,
-   "phrase": 16
+   "start": 37.001,
+   "end": 37.465,
+   "phrase": 17
   },
   {
    "text": "leaned",
-   "start": 35.564,
-   "end": 36.079,
-   "phrase": 16
+   "start": 37.465,
+   "end": 37.93,
+   "phrase": 17
   },
   {
    "text": "on",
-   "start": 36.079,
-   "end": 36.336,
-   "phrase": 16
+   "start": 37.93,
+   "end": 38.192,
+   "phrase": 17
   },
   {
    "text": "Fed",
-   "start": 36.336,
-   "end": 36.593,
-   "phrase": 16
+   "start": 38.192,
+   "end": 38.455,
+   "phrase": 17
   },
   {
    "text": "chair",
-   "start": 36.593,
-   "end": 36.85,
-   "phrase": 16
+   "start": 38.455,
+   "end": 38.717,
+   "phrase": 17
   },
   {
    "text": "Arthur",
-   "start": 36.85,
-   "end": 37.365,
-   "phrase": 16
+   "start": 38.717,
+   "end": 39.181,
+   "phrase": 17
   },
   {
    "text": "Burns",
-   "start": 37.365,
-   "end": 37.622,
-   "phrase": 16
+   "start": 39.181,
+   "end": 39.444,
+   "phrase": 17
   },
   {
    "text": "to",
-   "start": 37.622,
-   "end": 37.88,
-   "phrase": 16
+   "start": 39.444,
+   "end": 39.706,
+   "phrase": 17
   },
   {
    "text": "keep",
-   "start": 37.88,
-   "end": 38.137,
-   "phrase": 16
+   "start": 39.706,
+   "end": 39.969,
+   "phrase": 17
   },
   {
    "text": "money",
-   "start": 38.137,
-   "end": 38.651,
-   "phrase": 16
+   "start": 39.969,
+   "end": 40.433,
+   "phrase": 17
   },
   {
    "text": "cheap.",
-   "start": 38.651,
-   "end": 38.909,
-   "phrase": 16
+   "start": 40.433,
+   "end": 40.696,
+   "phrase": 17
   },
   {
    "text": "Burns",
-   "start": 39.3,
-   "end": 39.611,
-   "phrase": 17
+   "start": 41.789,
+   "end": 42.029,
+   "phrase": 18
   },
   {
    "text": "gave",
-   "start": 39.611,
-   "end": 40.233,
-   "phrase": 17
+   "start": 42.029,
+   "end": 42.454,
+   "phrase": 18
   },
   {
    "text": "in.",
-   "start": 40.233,
-   "end": 40.544,
-   "phrase": 17
+   "start": 42.454,
+   "end": 42.694,
+   "phrase": 18
   },
   {
    "text": "What",
-   "start": 40.935,
-   "end": 41.106,
-   "phrase": 18
+   "start": 43.286,
+   "end": 43.459,
+   "phrase": 19
   },
   {
    "text": "followed",
-   "start": 41.106,
-   "end": 41.621,
-   "phrase": 18
+   "start": 43.459,
+   "end": 43.899,
+   "phrase": 19
   },
   {
    "text": "was",
-   "start": 41.621,
-   "end": 41.792,
-   "phrase": 18
+   "start": 43.899,
+   "end": 44.073,
+   "phrase": 19
   },
   {
    "text": "a",
-   "start": 41.792,
-   "end": 41.964,
-   "phrase": 18
+   "start": 44.073,
+   "end": 44.246,
+   "phrase": 19
   },
   {
    "text": "decade",
-   "start": 41.964,
-   "end": 42.478,
-   "phrase": 18
+   "start": 44.246,
+   "end": 44.687,
+   "phrase": 19
   },
   {
    "text": "of",
-   "start": 42.478,
-   "end": 42.65,
-   "phrase": 18
+   "start": 44.687,
+   "end": 44.86,
+   "phrase": 19
   },
   {
    "text": "runaway",
-   "start": 42.65,
-   "end": 43.164,
-   "phrase": 18
+   "start": 44.86,
+   "end": 45.301,
+   "phrase": 19
   },
   {
    "text": "inflation.",
-   "start": 43.164,
-   "end": 43.678,
-   "phrase": 18
+   "start": 45.301,
+   "end": 45.741,
+   "phrase": 19
   },
   {
    "text": "Wednesday,",
-   "start": 44.07,
-   "end": 45.096,
-   "phrase": 19
+   "start": 46.314,
+   "end": 46.778,
+   "phrase": 20
   },
   {
    "text": "2",
-   "start": 45.096,
-   "end": 45.438,
-   "phrase": 19
+   "start": 46.778,
+   "end": 47.382,
+   "phrase": 20
   },
   {
    "text": "PM",
-   "start": 45.438,
-   "end": 45.781,
-   "phrase": 19
+   "start": 47.382,
+   "end": 47.565,
+   "phrase": 20
   },
   {
    "text": "Eastern,",
-   "start": 45.781,
-   "end": 46.465,
-   "phrase": 19
+   "start": 47.565,
+   "end": 47.889,
+   "phrase": 20
   },
   {
    "text": "Warsh",
-   "start": 46.465,
-   "end": 46.807,
-   "phrase": 19
+   "start": 48.337,
+   "end": 48.655,
+   "phrase": 21
   },
   {
    "text": "chooses:",
-   "start": 46.807,
-   "end": 47.491,
-   "phrase": 19
+   "start": 48.655,
+   "end": 49.218,
+   "phrase": 21
   },
   {
    "text": "the",
-   "start": 47.883,
-   "end": 48.141,
-   "phrase": 20
+   "start": 49.703,
+   "end": 49.871,
+   "phrase": 22
   },
   {
    "text": "man",
-   "start": 48.141,
-   "end": 48.399,
-   "phrase": 20
+   "start": 49.871,
+   "end": 50.039,
+   "phrase": 22
   },
   {
    "text": "who",
-   "start": 48.399,
-   "end": 48.658,
-   "phrase": 20
+   "start": 50.039,
+   "end": 50.207,
+   "phrase": 22
   },
   {
    "text": "appointed",
-   "start": 48.658,
-   "end": 49.433,
-   "phrase": 20
+   "start": 50.207,
+   "end": 50.632,
+   "phrase": 22
   },
   {
    "text": "him\u2026",
-   "start": 49.433,
-   "end": 49.691,
-   "phrase": 20
+   "start": 50.632,
+   "end": 50.8,
+   "phrase": 22
   },
   {
    "text": "or",
-   "start": 50.083,
-   "end": 50.329,
-   "phrase": 21
+   "start": 51.592,
+   "end": 51.772,
+   "phrase": 23
   },
   {
    "text": "the",
-   "start": 50.329,
-   "end": 50.576,
-   "phrase": 21
+   "start": 51.772,
+   "end": 51.951,
+   "phrase": 23
   },
   {
    "text": "numbers.",
-   "start": 50.576,
-   "end": 51.07,
-   "phrase": 21
+   "start": 51.951,
+   "end": 52.27,
+   "phrase": 23
   },
   {
    "text": "Which",
-   "start": 51.461,
-   "end": 51.667,
-   "phrase": 22
+   "start": 52.796,
+   "end": 52.977,
+   "phrase": 24
   },
   {
    "text": "is",
-   "start": 51.667,
-   "end": 51.874,
-   "phrase": 22
+   "start": 52.977,
+   "end": 53.157,
+   "phrase": 24
   },
   {
    "text": "why",
-   "start": 51.874,
-   "end": 52.08,
-   "phrase": 22
+   "start": 53.157,
+   "end": 53.338,
+   "phrase": 24
   },
   {
    "text": "the",
-   "start": 52.08,
-   "end": 52.286,
-   "phrase": 22
+   "start": 53.338,
+   "end": 53.519,
+   "phrase": 24
   },
   {
    "text": "man",
-   "start": 52.286,
-   "end": 52.493,
-   "phrase": 22
+   "start": 53.519,
+   "end": 53.699,
+   "phrase": 24
   },
   {
    "text": "hand-picked",
-   "start": 52.493,
-   "end": 53.112,
-   "phrase": 22
+   "start": 53.699,
+   "end": 54.158,
+   "phrase": 24
   },
   {
    "text": "to",
-   "start": 53.112,
-   "end": 53.318,
-   "phrase": 22
+   "start": 54.158,
+   "end": 54.338,
+   "phrase": 24
   },
   {
    "text": "obey\u2026",
-   "start": 53.318,
-   "end": 53.731,
-   "phrase": 22
+   "start": 54.338,
+   "end": 54.658,
+   "phrase": 24
   }
  ]
 }

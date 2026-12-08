@@ -30,7 +30,7 @@ const T = {
   defy: wordAt(/^defy/, pS(P.defy)),
   may: pS(P.may), pres: pS(P.pres), instead: pS(P.instead), pct38: wordAt(/^3\.8%/, pS(P.instead)),
   sept: pS(P.sept), raised: pS(P.raised), answer: pS(P.answer), q1: pS(P.q1), markets: pS(P.markets),
-  pct96: wordAt(/^96%/, pS(P.markets)), before: pS(P.before), y1971: pS(P.y1971), gave: pS(P.gave),
+  pct96: wordAt(/^odds/, pS(P.markets)), before: pS(P.before), y1971: pS(P.y1971), gave: pS(P.gave),
   followed: pS(P.followed), wed2: pS(P.wed2), numbers: pS(P.numbers), which: pS(P.which),
   decade: wordAt(/^decade/, pS(P.followed)),
 };
@@ -44,7 +44,7 @@ const PLAN: [number, string, Move, Scene["tint"], Trans, Partial<Scene>?][] = [
   [gap(P.sept), "clips/f5.mp4", "in", "red", "flash"],
   [gap(P.answer), "clips/f6.mp4", "in", "none", "whipR"],
   [gap(P.markets), "clips/f7.mp4", "out", "none", "glitch"],
-  [gap(P.before), "clips/f8.mp4", "in", "gold", "dissolve", { rate: 0.5 }],
+  [gap(P.before), "clips/f8.mp4", "in", "gold", "dissolve", { rate: 0.33 }],
   [gap(P.followed), "clips/f9.mp4", "left", "red", "whipL"],
   [gap(P.wed2), "clips/f10.mp4", "in", "gold", "punch"],
   [gap(P.which), "clips/h1.mp4", "in", "gold", "flash"],

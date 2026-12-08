@@ -36,7 +36,7 @@ export const Captions: React.FC<{ words: Word[]; hidePhrases: number[]; y?: numb
   return (
     <AbsoluteFill style={{ alignItems: "center", pointerEvents: "none" }}>
       <div style={{
-        position: "absolute", top: y, width: 960, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 34px",
+        position: "absolute", top: y, width: 960, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 40px",
         transform: `scale(${0.7 + 0.3 * pop}) translateY(${(1 - pop) * 40}px)`, opacity: out,
       }}>
         {c.words.map((w, i) => {
@@ -50,7 +50,7 @@ export const Captions: React.FC<{ words: Word[]; hidePhrases: number[]; y?: numb
             <span key={i} style={{
               fontFamily: "Anton", fontSize: 104, lineHeight: 1.08, textTransform: "uppercase", letterSpacing: 1.5,
               color, display: "inline-block",
-              transform: `scale(${active ? 1 + 0.12 * Math.max(0, 1 - wp) + 0.04 : 1})`,
+              transform: `scale(${active ? 1 + 0.06 * Math.max(0, 1 - wp) + 0.02 : 1})`,
               WebkitTextStroke: "3px rgba(0,0,0,0.85)",
               textShadow: `0 6px 0 rgba(0,0,0,0.65), 0 0 28px ${isRed && active ? "rgba(224,49,43,0.55)" : isGold && active ? "rgba(242,193,78,0.5)" : "rgba(0,0,0,0.6)"}`,
             }}>{clean}</span>
