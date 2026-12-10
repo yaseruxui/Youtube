@@ -1,0 +1,142 @@
+<html dir="rtl"><head><meta charset="utf8"><style>
+@font-face{font-family:TD;src:url(fonts/thmanyahserifdisplay-Black.otf)}
+@font-face{font-family:TS;src:url(fonts/thmanyahsans-Bold.otf)}
+@font-face{font-family:TSM;src:url(fonts/thmanyahsans-Medium.otf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02060c}
+body{font-family:TS;color:#fff;position:relative;--c:#19d3ff;--cl:#bff4ff;--bg:#02060c}
+.sc{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.ft{position:absolute;object-fit:cover;filter:saturate(.75) contrast(1.08) brightness(.9)}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,6,12,.55),rgba(2,20,35,.15) 35%,rgba(2,6,12,.2) 55%,rgba(2,6,12,.95) 82%);mix-blend-mode:normal}
+.cyan{position:absolute;inset:0;background:#0a3550;mix-blend-mode:color;opacity:.35}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(25,211,255,.55),rgba(25,211,255,0) 70%);filter:blur(10px)}
+.ring{position:absolute;border-radius:50%;border:3px solid var(--c);box-shadow:0 0 40px var(--c),inset 0 0 40px rgba(25,211,255,.5)}
+.kick{font:30px TSM;color:var(--c);display:flex;gap:14px;align-items:center}
+.kick i{width:46px;height:3px;background:var(--c);display:inline-block;transform-origin:right;box-shadow:0 0 12px var(--c)}
+.hl{font:84px/1.3 TD;text-align:right}
+.ln{display:block;overflow:hidden;padding-bottom:10px;margin-bottom:-10px}
+.ln>span{display:inline-block}
+.a{color:var(--c);text-shadow:0 0 30px rgba(25,211,255,.45)}
+.sub{font:36px/1.5 TSM;color:#ffffffc8}
+.card{position:absolute;background:#fff;color:#06121c;border-radius:34px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.4)}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;padding:16px 26px;border-radius:60px;background:#fff;color:#06121c;font:30px TS;box-shadow:0 18px 50px rgba(0,0,0,.5);white-space:nowrap}
+.chip b{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font:26px TS;color:#fff}
+.dchip{background:rgba(2,6,12,.55);color:#fff;border:1.5px solid rgba(25,211,255,.6);backdrop-filter:blur(14px)}
+.dot{position:absolute;border-top:4px dotted rgba(191,244,255,.8);transform-origin:right center}
+.top{position:absolute;top:64px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;z-index:50}
+.brand{display:flex;gap:16px;align-items:center;font:36px TD;text-shadow:0 2px 14px #000a}
+.brand img{width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 2px rgba(25,211,255,.6),0 0 24px rgba(25,211,255,.5)}
+.tag{font:28px TSM;padding:12px 26px;border-radius:40px;background:rgba(2,6,12,.5);border:1px solid rgba(25,211,255,.45);display:flex;gap:10px;align-items:center;backdrop-filter:blur(12px)}
+.tag i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.prog{position:absolute;bottom:70px;left:64px;right:64px;height:6px;border-radius:6px;background:#ffffff1c;z-index:50}
+#pf{height:100%;border-radius:6px;background:var(--c);box-shadow:0 0 12px var(--c)}
+#grain{position:absolute;inset:-50px;z-index:60;opacity:.07;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.bubble{position:absolute;padding:28px 36px;border-radius:38px;font:38px/1.5 TSM;max-width:760px;box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.u{background:#fff;color:#06121c;border-bottom-right-radius:10px}
+.ai{background:linear-gradient(135deg,#19d3ff,#0aa6d6);color:#02121c;font-family:TS;border-bottom-left-radius:10px}
+.typing{display:inline-block;width:3px;height:40px;background:#06121c;vertical-align:middle;margin-right:4px}
+</style></head><body>
+<div class="top"><div class="brand"><img src="av.png">بكـــرة</div><div class="tag"><i></i>خبر جديد</div></div>
+
+<!-- S1 hook: full bleed, headline high, glow bottom-left -->
+<div class="sc" id="s1"><img class="ft" id="f1" style="inset:0;width:1080px;height:1920px">
+ <div class="cyan"></div><div class="grade" style="background:linear-gradient(180deg,rgba(2,6,12,.85) 0%,rgba(2,6,12,.35) 30%,rgba(2,6,12,.1) 55%,rgba(2,6,12,.9) 100%)"></div>
+ <div class="glow" style="left:-160px;top:1300px;width:620px;height:620px"></div>
+ <div class="ring" style="left:-120px;top:1340px;width:520px;height:520px;opacity:.5"></div>
+ <div style="position:absolute;top:230px;right:70px;left:120px"><div class="kick"><i></i>ElevenLabs</div>
+  <div class="hl" style="margin-top:18px;font-size:96px"><span class="ln"><span>صار فيك تعمل</span></span><span class="ln"><span>فيديو كامـــل</span></span><span class="ln"><span class="a">بدون CapCut؟</span></span></div></div>
+ <div class="chip dchip" id="c1" style="right:70px;top:1560px"><b style="background:#19d3ff;color:#02121c">AI</b>أداة فيديو جديدة</div>
+</div>
+
+<!-- S2 tilted footage card top-left, headline bottom-right, app chips + dotted connectors -->
+<div class="sc" id="s2"><div style="position:absolute;inset:0;background:radial-gradient(70% 45% at 30% 30%,#06324a 0%,#02060c 70%)"></div>
+ <div class="glow" style="left:380px;top:120px;width:700px;height:700px;opacity:.6"></div>
+ <div id="cardwrap" style="position:absolute;left:56px;top:230px;width:700px;height:900px;transform:rotate(-4deg);border-radius:40px;overflow:hidden;box-shadow:0 40px 100px #000c,0 0 0 2px rgba(25,211,255,.5)">
+  <img class="ft" id="f2" style="left:-300px;top:0;width:1600px;height:900px"><div class="cyan"></div></div>
+ <div class="dot" id="d2a" style="right:110px;top:470px;width:220px;transform:rotate(-18deg)"></div>
+ <div class="dot" id="d2b" style="right:110px;top:820px;width:210px;transform:rotate(14deg)"></div>
+ <div class="chip" id="c2a" style="right:60px;top:380px"><b style="background:#111">▶</b>فيديو</div>
+ <div class="chip" id="c2b" style="right:60px;top:600px"><b style="background:#19d3ff;color:#02121c">♪</b>صوت</div>
+ <div class="chip" id="c2c" style="right:60px;top:820px"><b style="background:#6b7cff">T</b>نص</div>
+ <div style="position:absolute;top:1260px;right:70px;left:70px"><div class="kick"><i></i>تحديث جديد</div>
+  <div class="hl" style="margin-top:16px"><span class="ln"><span>ElevenLabs ضافت محرر</span></span><span class="ln"><span class="a">فيديو جوّا Flows</span></span></div>
+  <div class="sub" id="sb2" style="margin-top:26px">تايملاين كامل: فيديو، صوت ونص بمكان واحـــد</div></div>
+</div>
+
+<!-- S3 chat UI over blurred footage -->
+<div class="sc" id="s3"><img class="ft" id="f3" style="left:-420px;top:0;width:3413px;height:1920px;filter:blur(14px) saturate(.7) brightness(.55)">
+ <div class="cyan"></div><div class="grade" style="background:linear-gradient(180deg,rgba(2,6,12,.7),rgba(2,6,12,.2) 40%,rgba(2,6,12,.85))"></div>
+ <div style="position:absolute;top:220px;right:70px;left:200px"><div class="kick"><i></i>وكيل المونتاج</div>
+  <div class="hl" style="margin-top:16px"><span class="ln"><span>بيعمل المونتاج</span></span><span class="ln"><span class="a">من كلامـــك</span></span></div></div>
+ <div class="bubble u" id="ub" style="right:70px;top:720px"></div>
+ <div class="bubble ai" id="ab" style="left:70px;top:1000px">تمام ✓ قصّيت المقدمة وضفت موسيقى</div>
+ <div class="card" id="tl" style="left:70px;right:70px;top:1260px;height:250px;padding:30px 34px">
+  <div style="font:26px TSM;color:#5b6b78;margin-bottom:18px">التايملاين</div>
+  <div style="display:flex;gap:10px;height:56px" id="trk1"><div style="flex:3;background:#19d3ff;border-radius:12px"></div><div style="flex:5;background:#0b7fa8;border-radius:12px"></div><div style="flex:2;background:#19d3ff;border-radius:12px"></div></div>
+  <div style="display:flex;gap:10px;height:40px;margin-top:14px" id="trk2"><div style="flex:10;background:repeating-linear-gradient(90deg,#c7d3dc 0 6px,transparent 6px 12px);border-radius:10px"></div></div>
+  <div id="cut" style="position:absolute;top:70px;bottom:24px;width:4px;background:#ff3d6e;border-radius:4px;box-shadow:0 0 12px #ff3d6e"></div></div>
+</div>
+
+<!-- S4 footage in glowing circle bottom-right, chips with connectors left -->
+<div class="sc" id="s4"><div style="position:absolute;inset:0;background:radial-gradient(60% 40% at 75% 68%,#06324a 0%,#02060c 70%)"></div>
+ <div style="position:absolute;top:220px;right:70px;left:70px"><div class="kick"><i></i>Voice Design</div>
+  <div class="hl" style="margin-top:16px"><span class="ln"><span>نفس صوت الشخصيـــة</span></span><span class="ln"><span class="a">بكل المشاهـــد</span></span></div></div>
+ <div class="glow" style="left:330px;top:780px;width:980px;height:980px"></div>
+ <div id="circ" style="position:absolute;left:400px;top:850px;width:840px;height:840px;border-radius:50%;overflow:hidden">
+  <img class="ft" id="f4" style="left:-330px;top:0;width:1493px;height:840px"><div class="cyan"></div></div>
+ <div class="ring" id="r4" style="left:400px;top:850px;width:840px;height:840px"></div>
+ <div class="dot" id="d4a" style="left:330px;top:1040px;width:170px;transform:rotate(12deg);transform-origin:left center"></div>
+ <div class="dot" id="d4b" style="left:330px;top:1290px;width:120px;transform-origin:left center"></div>
+ <div class="dot" id="d4c" style="left:330px;top:1540px;width:170px;transform:rotate(-12deg);transform-origin:left center"></div>
+ <div class="chip" id="c4a" style="left:50px;top:1000px"><b style="background:#19d3ff;color:#02121c">١</b>المشهد ١</div>
+ <div class="chip" id="c4b" style="left:50px;top:1250px"><b style="background:#19d3ff;color:#02121c">٢</b>المشهد ٢</div>
+ <div class="chip" id="c4c" style="left:50px;top:1500px"><b style="background:#19d3ff;color:#02121c">٣</b>المشهد ٣</div>
+</div>
+
+<!-- S5 outro -->
+<div class="sc" id="s5"><img class="ft" id="f5" style="inset:0;left:-640px;width:3413px;height:1920px;filter:saturate(.6) brightness(.45)">
+ <div class="cyan"></div><div class="grade" style="background:radial-gradient(60% 40% at 50% 45%,rgba(2,6,12,.3),rgba(2,6,12,.92))"></div>
+ <img id="lg" src="logo.png" style="position:absolute;left:-60px;top:420px;width:1200px;mix-blend-mode:screen">
+ <div style="position:absolute;top:1220px;right:90px;left:90px;text-align:center"><div class="hl" style="text-align:center;font-size:76px"><span class="ln"><span>صوت، فيديو ومونتاج</span></span><span class="ln"><span class="a">بمكان واحـــد.</span></span></div>
+ <div class="sub" id="sb5" style="margin-top:26px">تابع بكرة، كل أداة AI جديدة بتوصلك أول بأول</div></div>
+ <div class="chip" id="sub" style="left:50%;top:1610px;transform:translateX(-50%);background:#19d3ff;color:#02121c;font-size:34px;padding:20px 40px">🔔 اشترك</div>
+</div>
+
+<div class="prog"><div id="pf"></div></div><div id="grain"></div>
+<script>
+const FPS=30,T=25,$=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const eo=t=>1-Math.pow(1-cl(t),4);const eio=t=>{t=cl(t);return t<.5?8*t*t*t*t:1-Math.pow(-2*t+2,4)/2};
+const eb=t=>{t=cl(t);const c1=1.4,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const SC=[[0,4.5],[4.5,9.5],[9.5,14.5],[14.5,19.5],[19.5,25.2]];const N=[169,184,184,184,198];const TR=.5;
+const UT='قص أول ٣ ثواني، وحط موسيقى هادية تحت الصوت';
+function lines(el,l){el.querySelectorAll('.ln>span').forEach((s,i)=>{const p=eo((l-i*.12)/.75);s.style.transform=`translateY(${(1-p)*108}%)`})}
+function kick(el,l){const k=el.querySelector('.kick');if(!k)return;const p=eo(l/.6);k.style.opacity=p;k.querySelector('i').style.transform=`scaleX(${p})`}
+function pop(id,l,dx=0,dy=40){const e=$(id);const p=eb(l/.6);const o=cl(l/.25);e.style.opacity=o;e.style.transform=(e.style.transform.includes('translateX(-50%)')?'translateX(-50%) ':'')+`translate(${dx*(1-p)}px,${dy*(1-p)}px) scale(${.85+.15*p})`}
+function fade(id,l){const e=$(id);const p=eo(l/.7);e.style.opacity=p;e.style.transform=`translateY(${24*(1-p)}px)`}
+function dot(id,l){const e=$(id);const p=eo(l/.5);e.style.clipPath=`inset(0 0 0 ${100*(1-p)}%)`;if(e.style.transformOrigin.startsWith('left'))e.style.clipPath=`inset(0 ${100*(1-p)}% 0 0)`}
+async function setF(i,t){const img=$('f'+(i+1));const n=cl(Math.round((t-SC[i][0]+.5)*FPS)+1,1,N[i]);const src=`fr/s${i+1}/${String(n).padStart(4,'0')}.jpg`;if(!img.src.endsWith(src)){img.src=src;await img.decode().catch(()=>{})}}
+window.render=async function(f){const t=f/FPS;$('pf').style.width=(cl(t/T)*100)+'%';
+ for(let i=0;i<5;i++){const el=$('s'+(i+1));const [a,b]=SC[i];const vis=t>=a-TR/2-.01&&t<b+TR/2;el.style.display=vis?'block':'none';if(!vis)continue;
+  el.style.transform='';el.style.filter='';el.style.clipPath='';el.style.opacity=1;el.style.zIndex=i;
+  await setF(i,t);const l=t-a;
+  // transitions
+  if(i==0&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`translateX(${-1150*p}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*18}px)`}
+  if(i==1&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.transform=`translateX(${1150*(1-p)}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*18}px)`}
+  if(i==1&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`scale(${1+2.2*p})`;el.style.transformOrigin='38% 35%';el.style.opacity=1-cl(p*1.6-.4)}
+  if(i==2&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.transform=`scale(${.6+.4*p})`;el.style.opacity=cl(p*1.5)}
+  if(i==3&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.zIndex=10;el.style.clipPath=`circle(${p*1500}px at 820px 1270px)`}
+  if(i==3&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`translateY(${-1950*p}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*14}px)`}
+  if(i==4&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.zIndex=10;el.style.transform=`translateY(${1950*(1-p)}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*14}px)`}
+  const st=i==0?-1.5:.2;
+  lines(el,l-st);kick(el,l-st+.05);
+  if(i==0){$('f1').style.transform=`scale(${1.12-0.06*cl(l/4.5)})`;pop('c1',l-1.4,0,40)}
+  if(i==1){$('f2').style.transform=`translateX(${-40*l}px) scale(1.05)`;pop('c2a',l-.55,60,0);pop('c2b',l-.75,60,0);pop('c2c',l-.95,60,0);dot('d2a',l-.9);dot('d2b',l-1.1);fade('sb2',l-1.2)}
+  if(i==2){const ub=$('ub');const p=eo((l-.5)/.6);ub.style.opacity=p;ub.style.transform=`translateY(${40*(1-p)}px)`;const n=Math.floor(cl((l-.8)/1.5)*UT.length);ub.innerHTML=UT.slice(0,Math.max(n,1))+(n<UT.length?'<span class="typing"></span>':'');
+   pop('ab',l-2.6,0,40);pop('tl',l-3.1,0,60);const c=$('cut');c.style.right=(34+cl((l-3.6)/1)*300)+'px';c.style.opacity=cl((l-3.5)/.2);
+   $('trk1').firstElementChild.style.flex=String(3-2.2*eo((l-4)/.5))}
+  if(i==3){$('f4').style.transform=`scale(${1.05+.05*cl(l/5)})`;const cp=eb((l-.25)/.8);$('circ').style.transform=$('r4').style.transform=`scale(${.7+.3*cp})`;$('r4').style.opacity=cl(l/.4);
+   pop('c4a',l-.9,-60,0);pop('c4b',l-1.1,-60,0);pop('c4c',l-1.3,-60,0);dot('d4a',l-1.2);dot('d4b',l-1.4);dot('d4c',l-1.6)}
+  if(i==4){$('f5').style.transform=`scale(${1+.05*cl(l/5)})`;const p=eo((l-.3)/1);$('lg').style.opacity=p;$('lg').style.transform=`scale(${.92+.08*p})`;fade('sb5',l-1.3);pop('sub',l-1.7,0,40)}
+ }return true};
+window.ready=()=>document.fonts.ready.then(()=>true);
+</script></body></html>
