@@ -93,15 +93,21 @@ body{font-family:TS;color:#fff;position:relative;--c:#19d3ff;--cl:#bff4ff;--bg:#
  <div class="chip" id="c4c" style="left:50px;top:1500px"><b style="background:#19d3ff;color:#02121c">٣</b>المشهد ٣</div>
 </div>
 
-<!-- S5 outro -->
-<div class="sc" id="s5"><img class="ft" id="f5" style="inset:0;left:-640px;width:3413px;height:1920px;filter:saturate(.6) brightness(.45)">
- <div class="cyan"></div><div class="grade" style="background:radial-gradient(60% 40% at 50% 45%,rgba(2,6,12,.3),rgba(2,6,12,.92))"></div>
- <img id="lg" src="logo.png" style="position:absolute;left:-60px;top:420px;width:1200px;mix-blend-mode:screen">
- <div style="position:absolute;top:1220px;right:90px;left:90px;text-align:center"><div class="hl" style="text-align:center;font-size:76px"><span class="ln"><span>صوت، فيديو ومونتاج</span></span><span class="ln"><span class="a">بمكان واحـــد.</span></span></div>
- <div class="sub" id="sb5" style="margin-top:26px">تابع بكرة، كل أداة AI جديدة بتوصلك أول بأول</div></div>
- <div class="chip" id="sub" style="left:50%;top:1610px;transform:translateX(-50%);background:#19d3ff;color:#02121c;font-size:34px;padding:20px 40px">🔔 اشترك</div>
+<!-- S5 subscribe end screen -->
+<div class="sc" id="s5"><img class="ft" id="f5" style="inset:0;left:-640px;width:3413px;height:1920px;filter:blur(10px) saturate(.6) brightness(.4)">
+ <div class="cyan"></div><div class="grade" style="background:radial-gradient(60% 40% at 50% 50%,rgba(2,6,12,.25),rgba(2,6,12,.92))"></div>
+ <div class="glow" style="left:90px;top:560px;width:900px;height:900px;opacity:.55"></div>
+ <img id="lg" src="logo.png" style="position:absolute;left:150px;top:190px;width:780px;mix-blend-mode:screen">
+ <div style="position:absolute;top:720px;right:80px;left:80px"><div class="hl" style="text-align:center;font-size:78px"><span class="ln"><span>اشترك وفعّل الجـــرس</span></span><span class="ln"><span class="a">حتى ما يفوتك إشي</span></span></div></div>
+ <div class="card" id="ccard" style="left:90px;right:90px;top:1060px;padding:44px 48px;border-radius:44px">
+  <div style="display:flex;align-items:center;gap:30px"><img src="av.png" style="width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 4px #19d3ff">
+   <div><div style="font:64px TD;color:#06121c">بكـــرة</div><div style="font:32px TSM;color:#5b6b78;margin-top:6px">@bukraai · أخبار AI كل يوم</div></div></div>
+  <div style="display:flex;gap:22px;margin-top:40px;align-items:center">
+   <div id="subbtn" style="flex:1;height:104px;border-radius:60px;background:#ff0000;color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;font:44px TS;box-shadow:0 14px 40px rgba(255,0,0,.35)"><svg width="54" height="38" viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#f00"/></svg><span id="subtx">اشترك</span></div>
+   <div id="bellbtn" style="width:104px;height:104px;border-radius:50%;background:#eef2f5;display:grid;place-items:center"><svg id="bell" width="54" height="54" viewBox="0 0 24 24"><path id="bellp" d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1z" fill="none" stroke="#06121c" stroke-width="1.8" stroke-linejoin="round"/></svg></div></div></div>
+ <div class="chip dchip" id="toast" style="left:50%;top:1600px;transform:translateX(-50%);font-size:34px;padding:22px 40px">🔔 تم تفعيل الإشعارات</div>
+ <svg id="cur" width="90" height="90" viewBox="0 0 24 24" style="position:absolute;left:0;top:0;filter:drop-shadow(0 6px 10px #000a)"><path d="M4 2l14 9.5-6.2 1.2 3.6 7-2.7 1.4-3.6-7L4 18.5z" fill="#fff" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/></svg>
 </div>
-
 <div class="prog"><div id="pf"></div></div><div id="grain"></div>
 <script>
 const FPS=30,T=25,$=id=>document.getElementById(id);
@@ -136,7 +142,17 @@ window.render=async function(f){const t=f/FPS;$('pf').style.width=(cl(t/T)*100)+
    $('trk1').firstElementChild.style.flex=String(3-2.2*eo((l-4)/.5))}
   if(i==3){$('f4').style.transform=`scale(${1.05+.05*cl(l/5)})`;const cp=eb((l-.25)/.8);$('circ').style.transform=$('r4').style.transform=`scale(${.7+.3*cp})`;$('r4').style.opacity=cl(l/.4);
    pop('c4a',l-.9,-60,0);pop('c4b',l-1.1,-60,0);pop('c4c',l-1.3,-60,0);dot('d4a',l-1.2);dot('d4b',l-1.4);dot('d4c',l-1.6)}
-  if(i==4){$('f5').style.transform=`scale(${1+.05*cl(l/5)})`;const p=eo((l-.3)/1);$('lg').style.opacity=p;$('lg').style.transform=`scale(${.92+.08*p})`;fade('sb5',l-1.3);pop('sub',l-1.7,0,40)}
+  if(i==4){$('f5').style.transform=`scale(${1+.05*cl(l/5)})`;const p=eo((l-.2)/.9);$('lg').style.opacity=p;$('lg').style.transform=`translateY(${-30*(1-p)}px)`;
+   pop('ccard',l-.6,0,80);
+   const P0=[1000,1900],P1=[600,1340],P2=[185,1340];const c=$('cur');let x,y,sc=1;
+   const m1=eio((l-1.1)/.6),m2=eio((l-2.3)/.5);x=P0[0]+(P1[0]-P0[0])*m1+(P2[0]-P1[0])*m2;y=P0[1]+(P1[1]-P0[1])*m1+(P2[1]-P1[1])*m2;
+   const k1=Math.sin(cl((l-1.75)/.22)*Math.PI),k2=Math.sin(cl((l-2.9)/.22)*Math.PI);sc=1-.18*(k1+k2);
+   c.style.opacity=cl((l-1)/.2)*(1-cl((l-4.3)/.3));c.style.transform=`translate(${x}px,${y}px) scale(${sc})`;
+   const sb=$('subbtn');const on=l>=1.86;sb.style.transform=`scale(${1-.05*k1})`;sb.style.background=on?'#eef2f5':'#ff0000';sb.style.color=on?'#06121c':'#fff';sb.style.boxShadow=on?'none':'0 14px 40px rgba(255,0,0,.35)';
+   sb.querySelector('svg').style.display=on?'none':'block';$('subtx').textContent=on?'مشترك ✓':'اشترك';
+   const bon=l>=3.0;const bb=$('bellbtn');bb.style.transform=`scale(${1-.08*k2})`;bb.style.background=bon?'#19d3ff':'#eef2f5';
+   $('bellp').setAttribute('fill',bon?'#06121c':'none');const w=bon?Math.sin((l-3)*28)*22*Math.exp(-(l-3)*3):0;$('bell').style.transform=`rotate(${w}deg)`;
+   pop('toast',l-3.15,0,40)}
  }return true};
 window.ready=()=>document.fonts.ready.then(()=>true);
 </script></body></html>
