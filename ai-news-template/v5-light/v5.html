@@ -1,0 +1,190 @@
+<html dir="rtl"><head><meta charset="utf8"><style>
+@font-face{font-family:TD;src:url(fonts/thmanyahserifdisplay-Black.otf)}
+@font-face{font-family:TS;src:url(fonts/thmanyahsans-Bold.otf)}
+@font-face{font-family:TSM;src:url(fonts/thmanyahsans-Medium.otf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#eef4f8}
+body{font-family:TS;color:#07131d;position:relative;--c:#0aa6d6;--cf:#19d3ff;--ink:#07131d}
+.sc{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.lbg{position:absolute;inset:0;background:radial-gradient(45% 30% at 85% 8%,#c6efff 0,rgba(198,239,255,0) 100%),radial-gradient(50% 32% at 8% 92%,#d3f5ff 0,rgba(211,245,255,0) 100%),linear-gradient(180deg,#f6fafc,#e9f2f7)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(7,19,29,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(7,19,29,.045) 2px,transparent 2px);background-size:90px 90px;-webkit-mask-image:radial-gradient(70% 60% at 50% 45%,#000,transparent)}
+.blob{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(25,211,255,.38),rgba(25,211,255,0) 68%);filter:blur(8px)}
+.ft{position:absolute;object-fit:cover}
+.fc{position:absolute;border-radius:40px;overflow:hidden;box-shadow:0 40px 90px rgba(10,40,60,.28),0 0 0 6px #fff}
+.sh{position:absolute;inset:-20%;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%);pointer-events:none}
+.kick{font:30px TSM;color:var(--c);display:flex;gap:14px;align-items:center}
+.kick i{width:46px;height:4px;border-radius:4px;background:var(--cf);display:inline-block;transform-origin:right}
+.hl{font:84px/1.3 TD;text-align:right;color:var(--ink)}
+.ln{display:block;overflow:hidden;padding-bottom:12px;margin-bottom:-12px}
+.ln>span{display:inline-block}
+.a{color:var(--c)}
+.card{position:absolute;background:#fff;color:var(--ink);border-radius:34px;box-shadow:0 30px 80px rgba(10,40,60,.18),0 0 0 1px rgba(7,19,29,.05)}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;padding:16px 26px;border-radius:60px;background:#fff;color:var(--ink);font:30px TS;box-shadow:0 16px 44px rgba(10,40,60,.2);white-space:nowrap}
+.chip b{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;font:26px TS;color:#fff}
+.gchip{background:rgba(7,19,29,.62);color:#fff;backdrop-filter:blur(14px);box-shadow:none;border:1.5px solid rgba(255,255,255,.25)}
+.top{position:absolute;top:64px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;z-index:50}
+.brand{display:flex;gap:16px;align-items:center;font:36px TD;color:var(--ink)}
+.brand img{width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 6px 20px rgba(10,40,60,.25)}
+.tag{font:28px TSM;padding:12px 26px;border-radius:40px;background:#fff;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(10,40,60,.12)}
+.tag i{width:14px;height:14px;border-radius:50%;background:#ff3d6e;box-shadow:0 0 0 5px rgba(255,61,110,.18)}
+body.dk .brand{color:#fff;text-shadow:0 2px 14px #000a}body.dk .tag{background:rgba(2,6,12,.5);color:#fff;box-shadow:none;border:1px solid rgba(25,211,255,.45)}
+.prog{position:absolute;bottom:70px;left:64px;right:64px;height:6px;border-radius:6px;background:rgba(7,19,29,.1);z-index:50}
+body.dk .prog{background:#ffffff1c}
+#pf{height:100%;border-radius:6px;background:var(--cf)}
+#grain{position:absolute;inset:-50px;z-index:60;opacity:.05;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.bar{height:22px;border-radius:11px;background:#e6edf2;margin-top:22px}
+.mk{position:relative;display:inline-block;padding:4px 12px;font:44px TS;direction:ltr}
+.mk u{position:absolute;left:0;top:8%;bottom:8%;background:rgba(25,211,255,.38);border-radius:8px;z-index:-1;width:0}
+.tl-dot{position:absolute;width:40px;height:40px;border-radius:50%;border:8px solid #fff}
+/* dark end screen */
+.dsc .ft{filter:blur(10px) saturate(.6) brightness(.4)}
+.cyan{position:absolute;inset:0;background:#0a3550;mix-blend-mode:color;opacity:.35}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(25,211,255,.55),rgba(25,211,255,0) 70%);filter:blur(10px)}
+.dsc .hl{color:#fff}.dsc .a{color:#19d3ff;text-shadow:0 0 30px rgba(25,211,255,.45)}
+.dchip{background:rgba(2,6,12,.55);color:#fff;border:1.5px solid rgba(25,211,255,.6);backdrop-filter:blur(14px);box-shadow:none}
+</style></head><body>
+<div class="top"><div class="brand"><img src="av.png">بكـــرة</div><div class="tag"><i></i>خبر جديد</div></div>
+
+<!-- S1 hook: 3D footage card bottom-left, giant $1 bottom-right -->
+<div class="sc" id="s1"><div class="lbg"></div><div class="grid"></div>
+ <div class="blob" style="left:380px;top:900px;width:900px;height:900px"></div>
+ <div style="position:absolute;top:220px;right:70px;left:90px"><div class="kick"><i></i>NVIDIA</div>
+  <div class="hl" style="margin-top:18px;font-size:96px"><span class="ln"><span>راتب مدير Nvidia</span></span><span class="ln"><span class="a">صار دولار واحـــد!</span></span></div></div>
+ <div class="fc" id="c1w" style="left:60px;top:700px;width:600px;height:900px"><img class="ft" id="f1" style="left:-500px;top:0;width:1600px;height:900px"><div class="sh" id="sh1"></div></div>
+ <div id="big" style="position:absolute;right:50px;top:1020px;direction:ltr;font:330px/1 TD;color:var(--ink);text-shadow:0 30px 60px rgba(10,40,60,.18);display:flex;align-items:baseline;gap:6px"><span style="font-size:200px;color:var(--c)">$</span><span id="dg">1</span></div>
+ <div class="chip" id="c1" style="right:70px;top:1420px"><b style="background:#76b900">N</b>الراتب السنوي الأساسي</div>
+</div>
+
+<!-- S2 timeline card left, tower footage right, headline bottom -->
+<div class="sc" id="s2"><div class="lbg"></div><div class="grid"></div>
+ <div class="blob" style="left:420px;top:60px;width:800px;height:800px"></div>
+ <div class="fc" id="c2w" style="right:56px;top:200px;width:560px;height:860px"><img class="ft" id="f2" style="left:-500px;top:0;width:1529px;height:860px"><div class="sh" id="sh2"></div></div>
+ <div class="chip gchip" id="c2n" style="right:96px;top:950px"><b style="background:#19d3ff;color:#02121c">CEO</b>Jensen Huang</div>
+ <div class="card" id="tlc" style="left:56px;top:300px;width:480px;height:720px;padding:44px 40px">
+  <div style="font:26px TSM;color:#6b7c88">الخط الزمني</div>
+  <div id="tlline" style="position:absolute;right:58px;top:150px;width:6px;height:470px;border-radius:6px;background:linear-gradient(#ff3d6e,#19d3ff);transform-origin:top"></div>
+  <div class="tl-dot" id="n1" style="right:41px;top:132px;background:#ff3d6e;box-shadow:0 0 0 2px #ff3d6e55,0 8px 20px #ff3d6e66"></div>
+  <div id="n1t" style="position:absolute;right:110px;top:126px"><div style="font:30px TS">١٢ نوفمبر</div><div style="font:26px TSM;color:#6b7c88;margin-top:4px">خرج من منصبه</div></div>
+  <div id="cnt" style="position:absolute;right:110px;top:300px;display:flex;align-items:baseline;gap:12px"><span id="cntn" style="font:120px/1 TD;color:var(--ink)">٠</span><span style="font:40px TS;color:var(--c)">يوم</span></div>
+  <div style="position:absolute;right:110px;top:428px;font:26px TSM;color:#6b7c88" id="cntl">بعيدًا عن الشركة</div>
+  <div class="tl-dot" id="n2" style="right:41px;top:602px;background:#19d3ff;box-shadow:0 0 0 2px #19d3ff55,0 8px 20px #19d3ff88"></div>
+  <div id="n2t" style="position:absolute;right:110px;top:590px"><div style="font:30px TS">٢٣ نوفمبر</div><div style="font:26px TSM;color:#6b7c88;margin-top:4px">عاد مديرًا تنفيذيًا ✓</div></div>
+ </div>
+ <div style="position:absolute;top:1170px;right:70px;left:70px"><div class="kick"><i></i>أزمة Nvidia</div>
+  <div class="hl" style="margin-top:16px"><span class="ln"><span>Jensen Huang رجع</span></span><span class="ln"><span class="a">بعد أزمة كبيـــرة</span></span></div></div>
+</div>
+
+<!-- S3 document: footage top-right, headline, 8-K card, x-chips -->
+<div class="sc" id="s3"><div class="lbg"></div><div class="grid"></div>
+ <div class="blob" style="left:-200px;top:1000px;width:900px;height:900px"></div>
+ <div class="fc" id="c3w" style="right:-30px;top:190px;width:820px;height:520px"><img class="ft" id="f3" style="left:-50px;top:0;width:924px;height:520px"><div class="sh" id="sh3"></div></div>
+ <div class="chip gchip" id="c3s" style="left:70px;top:560px;font-size:28px"><b style="background:#ff3d6e">8-K</b>ملف رسمي للبورصة</div>
+ <div style="position:absolute;top:780px;right:70px;left:70px"><div class="kick"><i></i>والآن؟</div>
+  <div class="hl" style="margin-top:16px"><span class="ln"><span>وثيقة رسمية تقول:</span></span><span class="ln"><span class="a">راتبه <bdi dir="ltr">$1</bdi> فقـــط</span></span></div></div>
+ <div class="card" id="doc" style="left:70px;right:150px;top:1120px;height:500px;padding:40px 44px;direction:ltr;text-align:left">
+  <div style="display:flex;justify-content:space-between;align-items:center"><div style="font:30px TS;letter-spacing:2px">NVIDIA CORP</div><div style="font:24px TS;padding:8px 18px;border-radius:12px;background:#07131d;color:#fff">FORM 8-K</div></div>
+  <div class="bar" style="width:92%"></div><div class="bar" style="width:70%"></div>
+  <div style="margin-top:26px"><span class="mk" id="mk1"><u></u>Annual base salary: $1</span></div>
+  <div style="margin-top:6px"><span class="mk" id="mk2" style="font-size:36px;font-family:TSM"><u></u>through Fiscal 2028</span></div>
+  <div class="bar" style="width:85%"></div><div class="bar" style="width:55%"></div>
+  <div id="stamp" style="position:absolute;right:-40px;bottom:-56px;width:190px;height:190px;border-radius:50%;border:7px solid #ff3d6e;color:#ff3d6e;display:grid;place-items:center;font:36px TD;direction:rtl;transform:rotate(-14deg);background:rgba(255,255,255,.85)">رسمي</div>
+ </div>
+ <div class="chip" id="x1" style="right:70px;top:1665px"><b style="background:#ff3d6e">✕</b>بلا مكافآت</div>
+ <div class="chip" id="x2" style="right:420px;top:1665px"><b style="background:#ff3d6e">✕</b>بلا أسهم جديدة</div>
+</div>
+
+<!-- S4 Kress: circle footage top-left, profile card right, money card -->
+<div class="sc" id="s4"><div class="lbg"></div><div class="grid"></div>
+ <div class="blob" style="left:-260px;top:80px;width:1000px;height:1000px"></div>
+ <div id="circ" style="position:absolute;left:-110px;top:220px;width:700px;height:700px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px #fff,0 0 0 13px #19d3ff,0 40px 90px rgba(10,40,60,.3)"><img class="ft" id="f4" style="left:-280px;top:0;width:1244px;height:700px"></div>
+ <div class="card" id="pc" style="right:56px;top:330px;width:500px;padding:36px 36px">
+  <div style="width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#19d3ff,#0a6fd6);color:#fff;display:grid;place-items:center;font:48px TS">CK</div>
+  <div style="font:44px TS;margin-top:22px;direction:ltr;text-align:right">Colette Kress</div>
+  <div style="font:28px TSM;color:#6b7c88;margin-top:6px">المديرة التنفيذية المؤقتة</div>
+  <div style="margin-top:22px;display:inline-flex;gap:10px;align-items:center;padding:10px 20px;border-radius:30px;background:#eaf8fd;color:var(--c);font:26px TS">أدارت Nvidia مكانه</div></div>
+ <div style="position:absolute;top:990px;right:70px;left:70px"><div class="kick"><i></i>المديرة المؤقتة</div>
+  <div class="hl" style="margin-top:16px"><span class="ln"><span>وماذا حصلت هي؟</span></span><span class="ln"><span class="a">مكافأة بالملاييـــن</span></span></div></div>
+ <div class="card" id="mc" style="left:70px;right:70px;top:1330px;height:300px;padding:36px 44px;overflow:hidden">
+  <svg id="chart" viewBox="0 0 940 300" style="position:absolute;left:0;bottom:0;width:940px;height:300px"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19d3ff" stop-opacity=".28"/><stop offset="1" stop-color="#19d3ff" stop-opacity="0"/></linearGradient></defs>
+   <path id="cha" d="M0 280 L120 250 L230 262 L340 200 L450 214 L560 150 L680 160 L800 80 L940 40 L940 300 L0 300Z" fill="url(#g)"/>
+   <path id="chl" d="M0 280 L120 250 L230 262 L340 200 L450 214 L560 150 L680 160 L800 80 L940 40" fill="none" stroke="#19d3ff" stroke-width="6" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+  <div style="position:relative;font:28px TSM;color:#6b7c88">منحة أسهم</div>
+  <div id="money" style="position:relative;font:118px/1.15 TD;direction:ltr;text-align:right;color:var(--ink)">$0</div></div>
+ <div class="chip" id="cash" style="left:110px;top:1660px"><b style="background:#16c784">+</b><span style="direction:ltr">$250K</span> كاش</div>
+</div>
+
+<!-- S5 subscribe end screen (dark brand moment) -->
+<div class="sc dsc" id="s5" style="background:#02060c"><img class="ft" id="f5" style="inset:0;left:-640px;width:3413px;height:1920px">
+ <div class="cyan"></div><div style="position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 50%,rgba(2,6,12,.25),rgba(2,6,12,.92))"></div>
+ <div class="glow" style="left:90px;top:560px;width:900px;height:900px;opacity:.55"></div>
+ <img id="lg" src="logo.png" style="position:absolute;left:150px;top:190px;width:780px;mix-blend-mode:screen">
+ <div style="position:absolute;top:720px;right:80px;left:80px"><div class="hl" style="text-align:center;font-size:78px"><span class="ln"><span>اشترك وفعّل الجـــرس</span></span><span class="ln"><span class="a">ليصلك الجديد أولًا بأول</span></span></div></div>
+ <div class="card" id="ccard" style="left:90px;right:90px;top:1060px;padding:44px 48px;border-radius:44px;box-shadow:0 30px 80px rgba(0,0,0,.55)">
+  <div style="display:flex;align-items:center;gap:30px"><img src="av.png" style="width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 4px #19d3ff">
+   <div><div style="font:64px TD;color:#06121c">بكـــرة</div><div style="font:32px TSM;color:#5b6b78;margin-top:6px">@bukraai · أخبار AI يوميًا</div></div></div>
+  <div style="display:flex;gap:22px;margin-top:40px;align-items:center">
+   <div id="subbtn" style="flex:1;height:104px;border-radius:60px;background:#ff0000;color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;font:44px TS;box-shadow:0 14px 40px rgba(255,0,0,.35)"><svg width="54" height="38" viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#f00"/></svg><span id="subtx">اشترك</span></div>
+   <div id="bellbtn" style="width:104px;height:104px;border-radius:50%;background:#eef2f5;display:grid;place-items:center"><svg id="bell" width="54" height="54" viewBox="0 0 24 24"><path id="bellp" d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1z" fill="none" stroke="#06121c" stroke-width="1.8" stroke-linejoin="round"/></svg></div></div></div>
+ <div class="chip dchip" id="toast" style="left:50%;top:1600px;transform:translateX(-50%);font-size:34px;padding:22px 40px">🔔 تم تفعيل الإشعارات</div>
+ <svg id="cur" width="90" height="90" viewBox="0 0 24 24" style="position:absolute;left:0;top:0;filter:drop-shadow(0 6px 10px #000a)"><path d="M4 2l14 9.5-6.2 1.2 3.6 7-2.7 1.4-3.6-7L4 18.5z" fill="#fff" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/></svg>
+</div>
+<div class="prog"><div id="pf"></div></div><div id="grain"></div>
+<script>
+const FPS=30,T=31.9,$=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const eo=t=>1-Math.pow(1-cl(t),4);const eio=t=>{t=cl(t);return t<.5?8*t*t*t*t:1-Math.pow(-2*t+2,4)/2};
+const eb=t=>{t=cl(t);const c1=1.4,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const SC=[[0,3.75],[3.75,10.7],[10.7,18.95],[18.95,25.25],[25.25,32.2]];const N=[150,255,282,228,240];const TR=.5;
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+function lines(el,l){el.querySelectorAll('.ln>span').forEach((s,i)=>{const p=eo((l-i*.12)/.75);s.style.transform=`translateY(${(1-p)*110}%)`})}
+function kick(el,l){const k=el.querySelector('.kick');if(!k)return;const p=eo(l/.6);k.style.opacity=p;k.querySelector('i').style.transform=`scaleX(${p})`}
+function pop(id,l,dx=0,dy=40,base=''){const e=$(id);const p=eb(l/.6);e.style.opacity=cl(l/.25);e.style.transform=base+`translate(${dx*(1-p)}px,${dy*(1-p)}px) scale(${.85+.15*p})`}
+function shine(id,l,at){$(id).style.transform=`translateX(${-140+280*eio((l-at)/1.1)}%)`}
+async function setF(i,t){const img=$('f'+(i+1));const n=cl(Math.round((t-SC[i][0]+.5)*FPS)+1,1,N[i]);const src=`fr/s${i+1}/${String(n).padStart(4,'0')}.jpg`;if(!img.src.endsWith(src)){img.src=src;await img.decode().catch(()=>{})}}
+window.render=async function(f){const t=f/FPS;$('pf').style.width=(cl(t/T)*100)+'%';document.body.className=t>=SC[4][0]-.05?'dk':'';
+ for(let i=0;i<5;i++){const el=$('s'+(i+1));const [a,b]=SC[i];const vis=t>=a-TR/2-.01&&t<b+TR/2;el.style.display=vis?'block':'none';if(!vis)continue;
+  el.style.transform='';el.style.filter='';el.style.clipPath='';el.style.opacity=1;el.style.zIndex=i;
+  await setF(i,t);const l=t-a;
+  if(i==0&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`translateX(${-1150*p}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*18}px)`}
+  if(i==1&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.transform=`translateX(${1150*(1-p)}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*18}px)`}
+  if(i==1&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`scale(${1+2.2*p})`;el.style.transformOrigin='70% 35%';el.style.opacity=1-cl(p*1.6-.4)}
+  if(i==2&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.transform=`scale(${.6+.4*p})`;el.style.opacity=cl(p*1.5)}
+  if(i==2&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`scale(${1-.06*p})`}
+  if(i==3&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.zIndex=10;el.style.clipPath=`circle(${p*1900}px at 240px 570px)`}
+  if(i==3&&t>b-TR/2){const p=eio((t-(b-TR/2))/TR);el.style.transform=`translateY(${-1950*p}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*14}px)`}
+  if(i==4&&t<a+TR/2){const p=eio((t-(a-TR/2))/TR);el.style.zIndex=10;el.style.transform=`translateY(${1950*(1-p)}px)`;el.style.filter=`blur(${Math.sin(p*Math.PI)*14}px)`}
+  const st=i==0?-1.5:.2;lines(el,l-st);kick(el,l-st+.05);
+  if(i==0){const p=eo(l/1.2);$('c1w').style.transform=`perspective(1800px) rotateY(${22-8*l/3.75}deg) rotateZ(${-4+1.5*p}deg) translateY(${60*(1-p)}px)`;$('c1w').style.opacity=cl(l/.3);
+   $('f1').style.transform=`scale(${1.08-.05*cl(l/4)})`;shine('sh1',l,.6);
+   const land=1.95;const dg=$('dg');if(l<land){const fr=Math.floor(l*15);let s='';const len=Math.max(1,7-Math.floor(l*3));for(let k=0;k<len;k++)s+=((fr*7+k*13)%9+1);dg.textContent=s;dg.style.color='#9fb3c0'}else{dg.textContent='1';dg.style.color='var(--ink)'}
+   const bp=eb((l-land)/.5);$('big').style.transform=`scale(${l<land?.82+.06*Math.sin(l*20):.82+.18*bp})`;$('big').style.transformOrigin='right bottom';$('big').style.opacity=cl((l-.15)/.3);
+   pop('c1',l-2.35,0,40)}
+  if(i==1){const p=eo(l/1);$('c2w').style.transform=`perspective(1800px) rotateY(${-16+6*l/7}deg) rotateZ(3deg) translateY(${50*(1-p)}px)`;$('f2').style.transform=`scale(${1.05+.06*cl(l/7)})`;shine('sh2',l,.4);
+   pop('c2n',l-.7,0,30);pop('tlc',l-2.6,-60,0,'rotate(-2deg) ');
+   const n1=eb((l-3.05)/.5);$('n1').style.transform=`scale(${n1})`;$('n1t').style.opacity=cl((l-3.1)/.3);
+   $('tlline').style.transform=`scaleY(${eio((l-3.3)/2.9)})`;
+   const cp=cl((l-4.9)/1.3);$('cntn').textContent=AR(Math.round(eo(cp)*11));$('cnt').style.opacity=cl((l-4.8)/.25);$('cntl').style.opacity=cl((l-5.2)/.3);
+   const n2=eb((l-6.2)/.5);$('n2').style.transform=`scale(${n2})`;$('n2t').style.opacity=cl((l-6.25)/.3)}
+  if(i==2){const p=eo(l/1);$('c3w').style.transform=`perspective(1800px) rotateY(${12-5*l/8}deg) rotateZ(-2deg) translateY(${-40*(1-p)}px)`;$('f3').style.transform=`scale(${1.04+.06*cl(l/8)})`;shine('sh3',l,.3);
+   pop('c3s',l-1.0,0,30);pop('doc',l-1.6,0,90,'rotate(-1.5deg) ');
+   $('mk1').querySelector('u').style.width=(100*eio((l-2.85)/.6))+'%';$('mk2').querySelector('u').style.width=(100*eio((l-4.5)/.55))+'%';
+   const sp=cl((l-3.4)/.3);$('stamp').style.opacity=sp;$('stamp').style.transform=`rotate(-14deg) scale(${1.8-.8*eo((l-3.4)/.3)})`;
+   pop('x1',l-5.55,0,40);pop('x2',l-6.7,0,40)}
+  if(i==3){const cp=eb((l-.1)/.8);$('circ').style.transform=`scale(${.75+.25*cp})`;$('f4').style.transform=`scale(${1.05+.06*cl(l/6)})`;
+   pop('pc',l-.5,80,0,'rotate(2deg) ');pop('mc',l-2.6,0,80);
+   $('chl').style.strokeDashoffset=1-eio((l-3.2)/1.5);$('cha').style.opacity=cl((l-3.6)/.8);
+   const mp=eo(cl((l-3.25)/1.3));$('money').textContent='$'+Math.round(mp*20000000).toLocaleString('en-US');
+   pop('cash',l-4.7,0,40)}
+  if(i==4){$('f5').style.transform=`scale(${1+.05*cl(l/5)})`;const p=eo((l-.2)/.9);$('lg').style.opacity=p;$('lg').style.transform=`translateY(${-30*(1-p)}px)`;
+   pop('ccard',l-.3,0,80);
+   const P0=[1000,1900],P1=[600,1340],P2=[185,1340];const c=$('cur');let x,y,sc=1;
+   const m1=eio((l-.6)/.5),m2=eio((l-1.6)/.45);x=P0[0]+(P1[0]-P0[0])*m1+(P2[0]-P1[0])*m2;y=P0[1]+(P1[1]-P0[1])*m1+(P2[1]-P1[1])*m2;
+   const k1=Math.sin(cl((l-1.15)/.22)*Math.PI),k2=Math.sin(cl((l-2.1)/.22)*Math.PI);sc=1-.18*(k1+k2);
+   c.style.opacity=cl((l-.5)/.2)*(1-cl((l-3.4)/.3));c.style.transform=`translate(${x}px,${y}px) scale(${sc})`;
+   const sb=$('subbtn');const on=l>=1.26;sb.style.transform=`scale(${1-.05*k1})`;sb.style.background=on?'#eef2f5':'#ff0000';sb.style.color=on?'#06121c':'#fff';sb.style.boxShadow=on?'none':'0 14px 40px rgba(255,0,0,.35)';
+   sb.querySelector('svg').style.display=on?'none':'block';$('subtx').textContent=on?'مشترك ✓':'اشترك';
+   const bon=l>=2.2;const bb=$('bellbtn');bb.style.transform=`scale(${1-.08*k2})`;bb.style.background=bon?'#19d3ff':'#eef2f5';
+   $('bellp').setAttribute('fill',bon?'#06121c':'none');const w=bon?Math.sin((l-2.2)*28)*22*Math.exp(-(l-2.2)*3):0;$('bell').style.transform=`rotate(${w}deg)`;
+   pop('toast',l-2.35,0,40,'translateX(-50%) ')}
+ }return true};
+window.ready=()=>document.fonts.ready.then(()=>true);
+</script></body></html>
