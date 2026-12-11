@@ -1,0 +1,222 @@
+<html dir="rtl"><head><meta charset="utf8"><style>
+@font-face{font-family:TD;src:url(fonts/thmanyahserifdisplay-Black.otf)}
+@font-face{font-family:TS;src:url(fonts/thmanyahsans-Bold.otf)}
+@font-face{font-family:TSB;src:url(fonts/thmanyahsans-Black.otf)}
+@font-face{font-family:TSM;src:url(fonts/thmanyahsans-Medium.otf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fbf4ea}
+body{font-family:TS;color:#2b1a12;position:relative;--p:#e0663a;--pl:#ffb38a;--g:#16a36a;--ink:#2b1a12;--r:#e5384f;--mute:#8a6f60}
+.sc{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.dbg{position:absolute;inset:-12%;background:radial-gradient(45% 30% at 90% 8%,rgba(255,170,120,.75),transparent 70%),radial-gradient(55% 35% at 0% 45%,rgba(200,180,255,.6),transparent 70%),radial-gradient(55% 38% at 100% 95%,rgba(150,230,195,.55),transparent 70%),radial-gradient(45% 30% at 10% 100%,rgba(255,214,130,.55),transparent 70%),linear-gradient(170deg,#fff8ef 0%,#fbf0e2 55%,#f7e9da 100%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(60,30,10,.09) 2px,transparent 2.5px);background-size:34px 34px;-webkit-mask-image:linear-gradient(180deg,transparent 25%,#000 55%,#000 90%,transparent)}
+.wm{position:absolute;font:460px/1 TSB;direction:ltr;color:transparent;-webkit-text-stroke:3px rgba(224,102,58,.13);white-space:nowrap}
+.beam{position:absolute;top:-20%;width:420px;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:rotate(18deg);filter:blur(30px)}
+.ft{position:absolute;object-fit:cover}
+.wcard{position:absolute;border-radius:32px;background:#fff;color:var(--ink);box-shadow:0 30px 70px rgba(120,60,20,.18),0 2px 0 rgba(255,255,255,.8) inset}
+.kick{font:30px TSM;color:var(--p);display:flex;gap:14px;align-items:center}
+.kick i{width:46px;height:4px;border-radius:4px;background:var(--p);display:inline-block;transform-origin:right}
+.hl{font:84px/1.3 TD;text-align:right;color:var(--ink)}
+.ln{display:block;overflow:hidden;padding-bottom:12px;margin-bottom:-12px}
+.ln>span{display:inline-block}
+.a{color:var(--p)}
+.num{font-family:TSB;direction:ltr;display:inline-block}
+.lat{direction:ltr;display:inline-block}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;padding:16px 26px;border-radius:60px;background:#fff;color:var(--ink);font:30px TS;box-shadow:0 16px 40px rgba(120,60,20,.2);white-space:nowrap}
+.chip b{min-width:50px;height:50px;padding:0 10px;border-radius:16px;display:grid;place-items:center;font:26px TS;color:#fff}
+.top{position:absolute;top:64px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;z-index:50}
+.brand{display:flex;gap:16px;align-items:center;font:36px TD;color:var(--ink)}
+.brand img{width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 3px rgba(224,102,58,.75)}
+.tag{font:28px TSM;padding:12px 26px;border-radius:40px;background:rgba(255,255,255,.75);border:1px solid rgba(224,102,58,.35);display:flex;gap:10px;align-items:center;backdrop-filter:blur(12px);color:var(--ink)}
+.tag i{width:14px;height:14px;border-radius:50%;background:var(--p);box-shadow:0 0 0 5px rgba(224,102,58,.2)}
+.prog{position:absolute;bottom:70px;left:64px;right:64px;height:6px;border-radius:6px;background:rgba(60,30,10,.12);z-index:50}
+#pf{height:100%;border-radius:6px;background:var(--p)}
+#grain{position:absolute;inset:-50px;z-index:60;opacity:.05;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vcard{position:absolute;border-radius:44px;overflow:hidden;box-shadow:0 40px 90px rgba(120,60,20,.28),0 0 0 6px rgba(255,255,255,.9)}
+.vcard .ft{left:0;top:0;width:100%;height:100%}
+.shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.45) 50%,transparent 60%);background-size:300% 100%}
+.ring{position:absolute;border-radius:50%;border:3px solid rgba(224,102,58,.55)}
+.stamp{position:absolute;border:8px solid var(--r);color:var(--r);font:64px TSB;padding:4px 30px;border-radius:20px;background:rgba(255,255,255,.85)}
+.app{position:absolute;width:150px;height:150px;border-radius:44px;background:#fff;display:grid;place-items:center;font-size:72px;box-shadow:0 24px 50px rgba(120,60,20,.22)}
+.app span{position:absolute;bottom:-52px;font:28px TS;white-space:nowrap;color:var(--ink)}
+.task{position:absolute;left:60px;right:60px;height:110px;border-radius:30px;background:#fff;display:flex;align-items:center;gap:22px;padding:0 30px;box-shadow:0 16px 40px rgba(120,60,20,.14);font:38px TS}
+.task .ck{width:62px;height:62px;border-radius:50%;border:4px solid #e8dbd0;display:grid;place-items:center;font:32px TSB;color:#fff;flex:none}
+.task .who{margin-inline-start:auto;font:24px TSM;color:var(--mute);direction:ltr}
+.plan{position:absolute;width:300px;height:150px;border-radius:34px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;box-shadow:0 20px 44px rgba(120,60,20,.16);font:52px TSB;direction:ltr}
+.plan small{font:24px TSM;color:var(--mute);direction:rtl}
+.sw{width:120px;height:66px;border-radius:40px;background:#e8dbd0;position:relative;flex:none}
+.sw i{position:absolute;top:7px;right:7px;width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.bar{height:34px;border-radius:20px;background:#efe3d8;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:20px}
+</style></head><body>
+<div class="top"><div class="brand"><img src="av.png">بكـــرة</div><div class="tag"><i></i>خبر جديد</div></div>
+
+<!-- S1 hook: thumbnail style -->
+<div class="sc" id="s1"><div class="dbg" id="bg1"></div><div class="dots"></div>
+ <div style="position:absolute;left:0;right:0;top:0;height:1180px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%)"><img class="ft" id="v1" style="left:-560px;top:0;width:2100px;height:1180px"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,18,.35),transparent 30%)"></div></div>
+ <div class="ring" id="rg1" style="left:190px;top:330px;width:700px;height:700px;border-color:rgba(255,255,255,.8)"></div><div class="ring" id="rg2" style="left:190px;top:330px;width:700px;height:700px;border-color:rgba(255,255,255,.8)"></div>
+ <div id="big" style="position:absolute;left:0;right:0;top:470px;text-align:center"><div class="num" id="n1" style="font-size:300px;line-height:1;color:#fff;text-shadow:0 20px 60px rgba(20,60,30,.55),0 0 2px rgba(0,0,0,.3)">$0</div></div>
+ <div class="chip" id="wk" style="right:90px;top:330px;font-size:36px"><b style="background:var(--g)">↻</b>كل أسبوع</div>
+ <div class="chip" id="dl1" style="left:80px;top:850px;font-size:34px;background:var(--r);color:#fff">⏳ ينتهي <span class="num">8</span> يناير</div>
+ <div style="position:absolute;top:1250px;right:60px;left:60px;text-align:center"><div class="kick" style="justify-content:center"><i></i><span class="lat">Claude Duet</span><i></i></div>
+  <div class="hl" style="margin-top:14px;font-size:112px;line-height:1.2;text-align:center"><span class="ln"><span><span class="num">500</span> دولار ببلاش</span></span><span class="ln"><span class="a">كل أسبـــوع!</span></span></div></div>
+</div>
+
+<!-- S2 credit not cash -->
+<div class="sc" id="s2"><div class="dbg" id="bg2" style="transform:scaleX(-1)"></div><div class="dots"></div><div class="beam" id="bm2"></div><div class="wm" id="wm2" style="left:-60px;top:1380px">CREDIT</div>
+ <div style="position:absolute;top:250px;right:60px;left:60px"><div class="kick"><i></i>انتبه للتفاصيل</div>
+  <div class="hl" style="margin-top:14px"><span class="ln"><span>رصيد من <span class="lat">Anthropic</span></span></span><span class="ln"><span class="a">مش كـــاش!</span></span></div></div>
+ <div class="vcard" id="cash" style="left:60px;top:600px;width:560px;height:420px"><img class="ft" id="v2"><div id="cashdim" style="position:absolute;inset:0;background:rgba(255,255,255,0)"></div></div>
+ <div class="stamp" id="stp" style="left:140px;top:740px">✕ مش كاش</div>
+ <div class="wcard" id="bal" style="right:60px;left:300px;top:1080px;height:330px;padding:36px 40px">
+  <div style="display:flex;align-items:center;gap:18px"><div style="width:80px;height:80px;border-radius:26px;background:linear-gradient(135deg,#ffb38a,#e0663a);display:grid;place-items:center;font:44px TSB;color:#fff">✦</div><div><div style="font:30px TSB" class="lat">Claude Duet</div><div style="font:24px TSM;color:var(--mute)">رصيد هالأسبوع</div></div></div>
+  <div class="num" id="baln" style="font-size:110px;margin-top:22px;color:var(--g)">$0.00</div></div>
+ <div class="chip" id="ag" style="right:60px;top:1450px;font-size:32px"><b style="background:var(--p)">✦</b>وكيل ذكاء اصطناعي جديد</div>
+ <div class="chip" id="off" style="right:60px;top:1560px;font-size:32px;background:var(--ink);color:#fff">رسميا · <span class="num">10</span> ديسمبر</div>
+</div>
+
+<!-- S3 what it does -->
+<div class="sc" id="s3"><div class="dbg" id="bg3"></div><div class="dots"></div><div class="beam" id="bm3"></div><div class="wm" id="wm3" style="left:-60px;top:1420px">DUET</div>
+ <div style="position:absolute;top:250px;right:60px;left:60px"><div class="kick"><i></i>شو بيعمل؟</div>
+  <div class="hl" style="margin-top:14px"><span class="ln"><span>بيمسك المهام</span></span><span class="ln"><span class="a">لحالـــه!</span></span></div></div>
+ <svg id="cn" width="1080" height="700" style="position:absolute;left:0;top:520px"><path id="cnl" d="M540 330 C420 330 330 250 230 200" fill="none" stroke="#e0663a" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/><path id="cnr" d="M540 330 C660 330 750 250 850 200" fill="none" stroke="#e0663a" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/></svg>
+ <div class="ring" id="or1" style="left:330px;top:640px;width:420px;height:420px"></div>
+ <div id="orb" style="position:absolute;left:370px;top:680px;width:340px;height:340px;border-radius:50%;overflow:hidden;box-shadow:0 30px 80px rgba(224,102,58,.45),0 0 0 10px #fff"><img class="ft" id="v3" style="left:-120px;top:0;width:605px;height:340px"><div style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,179,138,.35),rgba(224,102,58,.35));mix-blend-mode:multiply"></div></div>
+ <div id="spark" style="position:absolute;left:640px;top:660px;width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#ffb38a,#e0663a);display:grid;place-items:center;font:52px TSB;color:#fff;box-shadow:0 10px 30px rgba(224,102,58,.5)">✦</div>
+ <div class="app" id="ap1" style="left:120px;top:620px">✉️<span>الإيميل</span></div>
+ <div class="app" id="ap2" style="left:810px;top:620px">📅<span>التقويم</span></div>
+ <div class="task" id="tk1" style="top:1130px"><div class="ck">✓</div>رد على إيميل مهم<div class="who">Duet</div></div>
+ <div class="task" id="tk2" style="top:1260px"><div class="ck">✓</div>رتّب اجتماع بكرة<div class="who">Duet</div></div>
+ <div class="task" id="tk3" style="top:1390px"><div class="ck">✓</div>ذكّرك بموعد الدكتور<div class="who">Duet</div></div>
+ <div style="position:absolute;left:0;right:0;top:1540px;display:flex;justify-content:center"><div class="chip" id="nr3" style="position:relative;font-size:36px;padding:20px 36px;background:var(--p);color:#fff">من غير ما تطلب منه ✦</div></div>
+</div>
+
+<!-- S4 why the credit -->
+<div class="sc" id="s4"><div class="dbg" id="bg4" style="transform:scaleX(-1)"></div><div class="dots"></div><div class="beam" id="bm4"></div><div class="wm" id="wm4" style="left:-60px;top:1420px">24/7</div>
+ <div style="position:absolute;top:250px;right:60px;left:60px"><div class="kick"><i></i>ليش الرصيد؟</div>
+  <div class="hl" style="margin-top:14px"><span class="ln"><span>بيشتغل بالخلفية</span></span><span class="ln"><span class="a">وبيصرف كتيـــر</span></span></div></div>
+ <div class="vcard" id="slp" style="left:60px;right:60px;top:590px;height:470px"><img class="ft" id="v4"><div class="shine" id="sh4"></div></div>
+ <div class="chip" id="bg4c" style="right:90px;top:620px;font-size:32px;background:var(--ink);color:#fff">🌙 شغّال وانت نايم</div>
+ <div class="wcard" id="use" style="left:60px;right:60px;top:1100px;height:210px;padding:30px 40px">
+  <div style="display:flex;justify-content:space-between;font:28px TS"><span>استهلاك خطتك</span><span class="num" id="usep" style="font-size:30px">0%</span></div>
+  <div class="bar" style="margin-top:22px"><i id="useb" style="width:0%;background:linear-gradient(90deg,#ffb38a,#e5384f)"></i></div>
+  <div style="font:24px TSM;color:var(--mute);margin-top:16px" id="usel">المهام بالخلفية بتاكل من الحد</div></div>
+ <div class="wcard" id="gift" style="left:160px;right:160px;top:1360px;height:280px;padding:34px;text-align:center;background:linear-gradient(150deg,#1fbf7c,#0f8a57);color:#fff">
+  <div style="font:30px TS;opacity:.9">هدية من <span class="lat">Anthropic</span></div>
+  <div class="num" id="gn" style="font-size:120px;line-height:1.1">+$0</div><div style="font:30px TS">كل أسبوع</div></div>
+</div>
+
+<!-- S5 who gets it -->
+<div class="sc" id="s5"><div class="dbg" id="bg5"></div><div class="dots"></div><div class="beam" id="bm5"></div><div class="wm" id="wm5" style="left:-60px;top:1420px">PLANS</div>
+ <div style="position:absolute;top:250px;right:60px;left:60px"><div class="kick"><i></i>مين بياخده؟</div>
+  <div class="hl" style="margin-top:14px"><span class="ln"><span>كل المشتركين</span></span><span class="ln"><span class="a">بالخطط المدفوعـــة</span></span></div></div>
+ <div class="vcard" id="caf" style="left:60px;top:590px;width:400px;height:711px"><img class="ft" id="v5"></div>
+ <div class="plan" id="p1" style="right:60px;top:600px">Pro<small>اشتراك شخصي</small></div>
+ <div class="plan" id="p2" style="right:60px;top:775px">Max<small>اشتراك شخصي</small></div>
+ <div class="plan" id="p3" style="right:60px;top:950px">Ultra<small>اشتراك شخصي</small></div>
+ <div class="plan" id="p4" style="right:60px;top:1125px">Team<small>الفرق</small></div>
+ <div class="chip" id="glb" style="left:60px;top:1340px;font-size:32px"><b style="background:#4a7bd9">🌍</b>بالدول المدعومة</div>
+ <div class="wcard" id="tg" style="left:60px;right:60px;top:1450px;height:170px;padding:0 40px;display:flex;align-items:center;gap:26px">
+  <div class="sw" id="sw"><i id="swk"></i></div><div style="flex:1"><div style="font:36px TSB">بيتفعل لحاله</div><div style="font:26px TSM;color:var(--mute)">أول ما تفتح <span class="lat">Duet</span></div></div><div class="num" id="tgn" style="font-size:46px;color:var(--g);opacity:0">+$500</div></div>
+</div>
+
+<!-- S6 caution -->
+<div class="sc" id="s6"><div class="dbg" id="bg6" style="transform:scaleX(-1)"></div><div class="dots"></div><div class="beam" id="bm6"></div><div class="wm" id="wm6" style="left:-60px;top:1420px">LIMIT</div>
+ <div style="position:absolute;top:250px;right:60px;left:60px"><div class="kick" style="color:var(--r)"><i style="background:var(--r)"></i>بس انتبه</div>
+  <div class="hl" style="margin-top:14px"><span class="ln"><span>في حد يومي…</span></span><span class="ln"><span class="a">والرصيد ما بيتجمـــع</span></span></div></div>
+ <div id="gauge" style="position:absolute;left:60px;top:600px;width:470px;height:470px">
+  <svg width="470" height="470" viewBox="0 0 470 470" style="position:absolute;inset:0;transform:rotate(-90deg)"><circle cx="235" cy="235" r="200" fill="#fff" stroke="#efe3d8" stroke-width="34"/><circle id="ga" cx="235" cy="235" r="200" fill="none" stroke="#e0663a" stroke-width="34" stroke-linecap="round" stroke-dasharray="1257" stroke-dashoffset="1257"/></svg>
+  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="num" id="gv" style="font-size:120px;line-height:1">$0</div><div style="font:30px TS;color:var(--mute)">كل <span class="num" style="font-size:30px">24</span> ساعة</div></div></div>
+ <div class="vcard" id="calc" style="left:570px;right:60px;top:620px;height:430px"><img class="ft" id="v6"></div>
+ <div class="wcard" id="wkc" style="left:60px;right:60px;top:1130px;height:300px;padding:34px 40px">
+  <div style="display:flex;justify-content:space-between;align-items:center;font:30px TS"><span>رصيد الأسبوع</span><span class="num" id="wkn" style="font-size:44px;color:var(--g)">$500</span></div>
+  <div class="bar" style="margin-top:24px;height:40px"><i id="wkb" style="width:100%;background:linear-gradient(90deg,#1fbf7c,#0f8a57)"></i></div>
+  <div style="display:flex;justify-content:space-between;font:24px TSM;color:var(--mute);margin-top:18px"><span>بداية الأسبوع</span><span>آخر الأسبوع ↺</span></div></div>
+ <div class="chip" id="gone" style="right:60px;top:1470px;font-size:34px;background:var(--r);color:#fff">✕ اللي ما بتستخدمه بيروح</div>
+</div>
+
+<!-- S7 subscribe (dark) -->
+<div class="sc" id="s7" style="background:#0a0604"><div style="position:absolute;inset:0;background:radial-gradient(50% 35% at 50% 28%,rgba(224,102,58,.3),transparent 70%),radial-gradient(50% 30% at 0% 80%,rgba(22,163,106,.25),transparent 70%),linear-gradient(170deg,#0a0604 0%,#1a0d07 60%,#24120a 100%)"></div>
+ <img class="ft" id="v7" style="left:-1170px;top:0;width:3413px;height:1920px;filter:saturate(.8) brightness(.7);opacity:.5;mix-blend-mode:screen">
+ <img id="lg" src="logo.png" style="position:absolute;left:150px;top:190px;width:780px;mix-blend-mode:screen">
+ <div style="position:absolute;top:720px;right:80px;left:80px"><div class="hl" style="text-align:center;font-size:78px;color:#fff"><span class="ln"><span>اشترك واضغط الجـــرس</span></span><span class="ln"><span class="a" style="color:#ffb38a">عشان ما يفوتك الجاي</span></span></div></div>
+ <div class="wcard" id="ccard" style="left:90px;right:90px;top:1060px;padding:44px 48px;border-radius:44px">
+  <div style="display:flex;align-items:center;gap:30px"><img src="av.png" style="width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 4px #e0663a">
+   <div><div style="font:64px TD;color:#06121c">بكـــرة</div><div style="font:32px TSM;color:#5b6b78;margin-top:6px">@bukraai · أخبار وأدوات AI</div></div></div>
+  <div style="display:flex;gap:22px;margin-top:40px;align-items:center">
+   <div id="subbtn" style="flex:1;height:104px;border-radius:60px;background:#ff0000;color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;font:44px TS;box-shadow:0 14px 40px rgba(255,0,0,.35)"><svg width="54" height="38" viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#f00"/></svg><span id="subtx">اشترك</span></div>
+   <div id="bellbtn" style="width:104px;height:104px;border-radius:50%;background:#eef2f5;display:grid;place-items:center"><svg id="bell" width="54" height="54" viewBox="0 0 24 24"><path id="bellp" d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1z" fill="none" stroke="#06121c" stroke-width="1.8" stroke-linejoin="round"/></svg></div></div></div>
+ <div style="position:absolute;left:0;right:0;top:1600px;display:flex;justify-content:center"><div class="chip" id="toast" style="position:relative;font-size:34px;padding:22px 40px;background:rgba(40,20,10,.85);color:#fff;border:1.5px solid rgba(224,102,58,.6);box-shadow:none">🔔 تم تفعيل الإشعارات</div></div>
+ <svg id="cur" width="90" height="90" viewBox="0 0 24 24" style="position:absolute;left:0;top:0;filter:drop-shadow(0 6px 10px #000a)"><path d="M4 2l14 9.5-6.2 1.2 3.6 7-2.7 1.4-3.6-7L4 18.5z" fill="#fff" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/></svg>
+</div>
+<div class="prog"><div id="pf"></div></div><div id="grain"></div>
+<script>
+let T=42.4;let SC=[[0,4.7],[4.7,12.15],[12.15,18.0],[18.0,25.0],[25.0,32.75],[32.75,38.05],[38.05,42.9]];
+let C={wk:1.2,jan:3.2,rsd:.35,cash:1.9,duet:2.9,ag:4.9,off:6.1,link:.3,em:1.0,cal:1.5,t1:2.4,t2:2.75,t3:3.1,nr:4.8,bgw:1.15,burn:1.9,gift:3.4,g500:5.4,pro:1.5,max:1.95,ultra:2.4,team:2.85,glb:3.35,tog:4.7,lim:1.4,gone:3.1,wend:4.3};
+const FPS=30,TR=.5,NS=7,$=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const eo=t=>1-Math.pow(1-cl(t),4);const eio=t=>{t=cl(t);return t<.5?8*t*t*t*t:1-Math.pow(-2*t+2,4)/2};
+const eb=t=>{t=cl(t);const c1=1.4,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+function lines(el,l){el.querySelectorAll('.ln>span').forEach((s,i)=>{const p=eo((l-i*.12)/.75);s.style.transform=`translateY(${(1-p)*110}%)`})}
+function kick(el,l){const k=el.querySelector('.kick');if(!k)return;const p=eo(l/.6);k.style.opacity=p;k.querySelectorAll('i').forEach(i=>i.style.transform=`scaleX(${p})`)}
+function pop(id,l,dx=0,dy=40,base=''){const e=$(id);const p=eb(l/.6);e.style.opacity=cl(l/.25);e.style.transform=base+`translate(${dx*(1-p)}px,${dy*(1-p)}px) scale(${.85+.15*p})`}
+function enter(id,l,dy=60){const e=$(id);const p=eb(l/.6);e.style.opacity=cl(l/.25);e.style.transform=`translateY(${(1-p)*dy}px)`}
+function skel(e,on){e.style.filter=`saturate(${.25+.75*on})`;e.style.opacity=Math.min(+e.style.opacity||1,.55+.45*on)}
+async function vid(id,clip,s,rate=1,off=0){const img=$(id);const n=cl(Math.round((off+Math.max(0,s)*rate)*FPS)+1,1,300);const src=`fr/${clip}/${String(n).padStart(4,'0')}.jpg`;if(!img.src.endsWith(src)){img.src=src;await img.decode().catch(()=>{})}}
+const money=v=>'$'+Math.round(v);
+window.render=async function(f){const t=f/FPS;$('pf').style.width=(cl(t/T)*100)+'%';$('pf').parentElement.style.opacity=t>SC[6][0]?0:1;const dk=t>SC[6][0]-.05;document.querySelector('.brand').style.color=dk?'#fff':'';const tg=document.querySelector('.tag');tg.style.background=dk?'rgba(255,255,255,.12)':'';tg.style.color=dk?'#fff':'';
+ for(let i=0;i<NS;i++){const el=$('s'+(i+1));const [a,b]=SC[i];const vis=t>=a-TR/2-.01&&t<b+TR/2;el.style.display=vis?'block':'none';if(!vis)continue;
+  el.style.transform='';el.style.filter='';el.style.clipPath='';el.style.opacity=1;el.style.zIndex=i;el.style.transformOrigin='50% 50%';
+  const l=t-a;const tin=i>0&&t<a+TR/2?eio((t-(a-TR/2))/TR):1, tout=i<NS-1&&t>b-TR/2?eio((t-(b-TR/2))/TR):0;
+  // 0->1 whip, 1->2 iris, 2->3 push up, 3->4 zoom, 4->5 whip back, 5->6 push up
+  if(i==0&&tout>0){el.style.transform=`translateX(${-1150*tout}px)`;el.style.filter=`blur(${Math.sin(tout*Math.PI)*18}px)`}
+  if(i==1&&tin<1){el.style.transform=`translateX(${1150*(1-tin)}px)`;el.style.filter=`blur(${Math.sin(tin*Math.PI)*18}px)`}
+  if(i==2&&tin<1){el.style.zIndex=10;el.style.clipPath=`circle(${tin*1900}px at 540px 850px)`}
+  if(i==2&&tout>0){el.style.transform=`translateY(${-1950*tout}px)`;el.style.filter=`blur(${Math.sin(tout*Math.PI)*14}px)`}
+  if(i==3&&tin<1){el.style.zIndex=10;el.style.transform=`translateY(${1950*(1-tin)}px)`;el.style.filter=`blur(${Math.sin(tin*Math.PI)*14}px)`}
+  if(i==3&&tout>0){el.style.transform=`scale(${1+2.2*tout})`;el.style.transformOrigin='50% 50%';el.style.opacity=1-cl(tout*1.6-.4)}
+  if(i==4&&tin<1){el.style.transform=`scale(${.6+.4*tin})`;el.style.opacity=cl(tin*1.5)}
+  if(i==4&&tout>0){el.style.transform=`translateX(${1150*tout}px)`;el.style.filter=`blur(${Math.sin(tout*Math.PI)*18}px)`}
+  if(i==5&&tin<1){el.style.zIndex=10;el.style.transform=`translateX(${-1150*(1-tin)}px)`;el.style.filter=`blur(${Math.sin(tin*Math.PI)*18}px)`}
+  if(i==5&&tout>0){el.style.transform=`translateY(${-1950*tout}px)`;el.style.filter=`blur(${Math.sin(tout*Math.PI)*14}px)`}
+  if(i==6&&tin<1){el.style.zIndex=10;el.style.transform=`translateY(${1950*(1-tin)}px)`;el.style.filter=`blur(${Math.sin(tin*Math.PI)*14}px)`}
+  const bgE=$('bg'+(i+1));if(bgE)bgE.style.translate=`${Math.sin(l*.5)*40}px ${Math.cos(l*.4)*50}px`;const bm=$('bm'+(i+1));if(bm)bm.style.left=(-500+l*140)+'px';const wmE=$('wm'+(i+1));if(wmE)wmE.style.transform=`translateX(${-l*14}px)`;
+  const st=i==0?-1.5:.2;lines(el,l-st);kick(el,l-st+.05);
+  if(i==0){await vid('v1','47005',l,1,.5);$('v1').style.transform=`scale(${1.12-.06*cl(l/5)}) rotate(${l*.6}deg)`;
+   const c=eo(l/.9);$('n1').textContent=money(500*c);$('n1').style.transform=`scale(${1+.08*Math.sin(cl((l-.85)/.4)*Math.PI)})`;
+   ['rg1','rg2'].forEach((id,k)=>{const ph=((l+k*.9)%1.8)/1.8;$(id).style.transform=`scale(${.8+ph*.4})`;$(id).style.opacity=(1-ph)*.9});
+   pop('wk',l-C.wk,40,0,'rotate(4deg) ');pop('dl1',l-C.jan,-40,0,'rotate(-4deg) ')}
+  if(i==1){await vid('v2','18304',l,1);const cp=eb((l-.1)/.6);$('cash').style.opacity=cl(l/.3);$('cash').style.transform=`perspective(1400px) rotateY(${-12+3*Math.sin(l)}deg) rotateZ(-3deg) translateY(${(1-cp)*80}px)`;
+   const s=eb((l-C.cash)/.45);$('stp').style.opacity=cl((l-C.cash)/.12);$('stp').style.transform=`rotate(-12deg) scale(${2.2-1.2*s})`;$('cashdim').style.background=`rgba(255,255,255,${.35*cl((l-C.cash)/.3)})`;$('cash').style.filter=`grayscale(${cl((l-C.cash)/.3)})`;
+   enter('bal',l-.5);const bo=cl((l-C.duet)/.3);skel($('bal'),bo);$('baln').textContent='$'+(500*eo((l-C.duet)/1)).toFixed(2);
+   pop('ag',l-C.ag,0,30);pop('off',l-C.off,0,30,'rotate(-3deg) ')}
+  if(i==2){await vid('v3','42629',l,1);
+   const op=eb((l-.05)/.6);$('orb').style.transform=`scale(${.6+.4*op})`;$('orb').style.opacity=cl(l/.25);const ph=(l%1.6)/1.6;$('or1').style.transform=`scale(${1+ph*.3})`;$('or1').style.opacity=(1-ph)*cl((l-.3)/.3);
+   pop('spark',l-.4,0,0);$('spark').style.rotate=(l*40)+'deg';
+   pop('ap1',l-C.em,60,0,'rotate(-6deg) ');pop('ap2',l-C.cal,-60,0,'rotate(6deg) ');
+   const d1=cl((l-C.em)/.5),d2=cl((l-C.cal)/.5);$('cnl').style.opacity=d1;$('cnr').style.opacity=d2;$('cnl').style.strokeDashoffset=-l*40;$('cnr').style.strokeDashoffset=-l*40;
+   [['tk1',C.t1],['tk2',C.t2],['tk3',C.t3]].forEach(([id,c],k)=>{const e=$(id);const p=eb((l-.5-k*.1)/.6);e.style.opacity=cl((l-.5-k*.1)/.25)*(.55+.45*cl((l-c)/.3));e.style.transform=`translateX(${(1-p)*-70}px) scale(${1+.04*Math.sin(cl((l-c)/.4)*Math.PI)})`;const ck=e.querySelector('.ck');const on=l>c;ck.style.background=on?'#16a36a':'';ck.style.borderColor=on?'#16a36a':'';ck.style.color=on?'#fff':'transparent'});
+   pop('nr3',l-C.nr,0,30)}
+  if(i==3){await vid('v4','50754',l,1,1.5);const sp=eb((l-.1)/.6);$('slp').style.opacity=cl(l/.3);$('slp').style.transform=`translateY(${(1-sp)*70}px)`;$('sh4').style.backgroundPosition=`${150-cl((l-.6)/1.4)*200}% 0`;
+   pop('bg4c',l-C.bgw,30,0,'rotate(3deg) ');enter('use',l-.6);const u=eio((l-C.burn)/1.2)*(1-eio((l-C.gift-.3)/.8));const up=Math.round(92*u);$('usep').textContent=up+'%';$('useb').style.width=(92*u)+'%';$('usep').style.color=up>70?'#e5384f':'';
+   $('usel').textContent=l>C.gift+.6?'الرصيد بيدفع عنك أول':'المهام بالخلفية بتاكل من الحد';
+   const gp=eb((l-C.gift)/.6);$('gift').style.opacity=cl((l-C.gift)/.2);$('gift').style.transform=`translateY(${(1-gp)*80}px) rotate(${(1-gp)*-6}deg) scale(${1+.06*Math.sin(cl((l-C.g500)/.5)*Math.PI)})`;$('gn').textContent='+'+money(500*eo((l-C.gift-.2)/1.2))}
+  if(i==4){await vid('v5','43269',l,1);const cp=eb((l-.1)/.6);$('caf').style.opacity=cl(l/.3);$('caf').style.transform=`perspective(1400px) rotateY(${10-3*Math.sin(l*.8)}deg) translateY(${(1-cp)*80}px)`;
+   [['p1',C.pro],['p2',C.max],['p3',C.ultra],['p4',C.team]].forEach(([id,c],k)=>{const e=$(id);const p=eb((l-.4-k*.1)/.6);const on=cl((l-c)/.25);e.style.opacity=cl((l-.4-k*.1)/.25)*(.5+.5*on);e.style.transform=`translateX(${(1-p)*80}px) scale(${1+.07*Math.sin(cl((l-c)/.4)*Math.PI)})`;e.style.background=on>.5?'#e0663a':'#fff';e.style.color=on>.5?'#fff':'';e.querySelector('small').style.color=on>.5?'#ffe3d4':''});
+   pop('glb',l-C.glb,0,30);enter('tg',l-.8);const tg=cl((l-C.tog)/.35);skel($('tg'),cl((l-C.tog+.2)/.3));$('sw').style.background=tg>.5?'#16a36a':'';$('swk').style.right=(7+54*eio(tg))+'px';$('tgn').style.opacity=cl((l-C.tog-.4)/.3);$('tgn').style.transform=`scale(${.7+.3*eb((l-C.tog-.4)/.5)})`}
+  if(i==5){await vid('v6','38501',l,1,2);enter('gauge',l-.1);const g=eo((l-C.lim)/1.1);$('ga').style.strokeDashoffset=1257*(1-.75*g);$('gv').textContent=money(75*g);skel($('gauge'),cl((l-C.lim)/.3));
+   const cp=eb((l-.3)/.6);$('calc').style.opacity=cl((l-.3)/.25);$('calc').style.transform=`rotate(4deg) translateY(${(1-cp)*60}px)`;
+   enter('wkc',l-.6);const w=1-eio((l-C.wend)/.9);$('wkb').style.width=(100*w)+'%';$('wkn').textContent=money(500*w);$('wkn').style.color=w<.3?'#e5384f':'';
+   pop('gone',l-C.gone,0,30,'rotate(-3deg) ')}
+  if(i==6){await vid('v7','18305',l,1,1);const p=eo((l-.2)/.9);$('lg').style.opacity=p;$('lg').style.transform=`translateY(${-30*(1-p)}px)`;
+   pop('ccard',l-.3,0,80);
+   const P0=[1000,1900],P1=[600,1340],P2=[185,1340];const c=$('cur');
+   const m1=eio((l-.6)/.5),m2=eio((l-1.6)/.45);const x=P0[0]+(P1[0]-P0[0])*m1+(P2[0]-P1[0])*m2,y=P0[1]+(P1[1]-P0[1])*m1+(P2[1]-P1[1])*m2;
+   const k1=Math.sin(cl((l-1.15)/.22)*Math.PI),k2=Math.sin(cl((l-2.1)/.22)*Math.PI);
+   c.style.opacity=cl((l-.5)/.2)*(1-cl((l-3.4)/.3));c.style.transform=`translate(${x}px,${y}px) scale(${1-.18*(k1+k2)})`;
+   const sb=$('subbtn');const on=l>=1.26;sb.style.transform=`scale(${1-.05*k1})`;sb.style.background=on?'#eef2f5':'#ff0000';sb.style.color=on?'#06121c':'#fff';sb.style.boxShadow=on?'none':'0 14px 40px rgba(255,0,0,.35)';
+   sb.querySelector('svg').style.display=on?'none':'block';$('subtx').textContent=on?'مشترك ✓':'اشترك';
+   const bon=l>=2.2;const bb=$('bellbtn');bb.style.transform=`scale(${1-.08*k2})`;bb.style.background=bon?'#e0663a':'#eef2f5';
+   $('bellp').setAttribute('fill',bon?'#fff':'none');$('bellp').setAttribute('stroke',bon?'#fff':'#06121c');const w=bon?Math.sin((l-2.2)*28)*22*Math.exp(-(l-2.2)*3):0;$('bell').style.transform=`rotate(${w}deg)`;
+   pop('toast',l-2.35,0,40)}
+ }return true};
+window.ready=()=>document.fonts.ready.then(()=>true);
+</script></body></html>
